@@ -659,10 +659,15 @@
         "citations": 4093,
         "hindex": 15,
         "i10": 16
+      },
+      "2026-11-30": {
+        "citations": 4099,
+        "hindex": 15,
+        "i10": 16
       }
     }
   },
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "source": "dom",
   "papers": {
     "AutoML: A survey of the state-of-the-art": {
@@ -906,7 +911,8 @@
         "2026-11-26": 3000,
         "2026-11-27": 2999,
         "2026-11-28": 3004,
-        "2026-11-29": 3006
+        "2026-11-29": 3006,
+        "2026-11-30": 3006
       },
       "meta": {
         "authors": [
@@ -1164,7 +1170,8 @@
         "2026-11-26": 313,
         "2026-11-27": 312,
         "2026-11-28": 313,
-        "2026-11-29": 317
+        "2026-11-29": 317,
+        "2026-11-30": 317
       },
       "meta": {
         "authors": [
@@ -1433,7 +1440,8 @@
         "2026-11-26": 169,
         "2026-11-27": 169,
         "2026-11-28": 169,
-        "2026-11-29": 169
+        "2026-11-29": 169,
+        "2026-11-30": 169
       },
       "meta": {
         "authors": [
@@ -1694,7 +1702,8 @@
         "2026-11-26": 144,
         "2026-11-27": 145,
         "2026-11-28": 145,
-        "2026-11-29": 145
+        "2026-11-29": 145,
+        "2026-11-30": 145
       },
       "meta": {
         "authors": [
@@ -1956,7 +1965,8 @@
         "2026-11-26": 68,
         "2026-11-27": 68,
         "2026-11-28": 68,
-        "2026-11-29": 68
+        "2026-11-29": 68,
+        "2026-11-30": 68
       },
       "meta": {
         "authors": [
@@ -2220,7 +2230,8 @@
         "2026-11-26": 58,
         "2026-11-27": 59,
         "2026-11-28": 60,
-        "2026-11-29": 60
+        "2026-11-29": 60,
+        "2026-11-30": 60
       },
       "meta": {
         "authors": [
@@ -2486,7 +2497,8 @@
         "2026-11-26": 59,
         "2026-11-27": 59,
         "2026-11-28": 59,
-        "2026-11-29": 59
+        "2026-11-29": 59,
+        "2026-11-30": 59
       },
       "meta": {
         "authors": [
@@ -2750,7 +2762,8 @@
         "2026-11-26": 51,
         "2026-11-27": 51,
         "2026-11-28": 51,
-        "2026-11-29": 51
+        "2026-11-29": 51,
+        "2026-11-30": 51
       },
       "meta": {
         "authors": [
@@ -3016,7 +3029,8 @@
         "2026-11-26": 44,
         "2026-11-27": 44,
         "2026-11-28": 44,
-        "2026-11-29": 44
+        "2026-11-29": 44,
+        "2026-11-30": 44
       },
       "meta": {
         "authors": [
@@ -3276,7 +3290,8 @@
         "2026-11-26": 28,
         "2026-11-27": 28,
         "2026-11-28": 28,
-        "2026-11-29": 28
+        "2026-11-29": 28,
+        "2026-11-30": 28
       },
       "meta": {
         "abstract": "Skin disease is one of the most common types of human diseases, which may happen to everyone regardless of age, gender or race. Due to the high visual diversity, human diagnosis highly relies on personal experience; and there is a serious shortage of experienced dermatologists in many countries. To alleviate this problem, computer-aided diagnosis with state-of-the-art (SOTA) machine learning techniques would be a promising solution. In this paper, we aim at understanding the performance of convolutional neural network (CNN) based approaches. We first build two versions of skin disease datasets from Internet images: (a) Skin -10, which contains 10 common classes of skin disease with a total of 10,218 images; (b) Skin -100, which is a larger dataset that consists of 19,807 images of 100 skin disease classes. Based on these datasets, we benchmark several SOTA CNN models and show that the accuracy of skin -100 is much lower than the accuracy of skin -10. We then implement an ensemble method based on several CNN models and achieve the best accuracy of 79.01% for Skin -10 and 53.54% for Skin -100. We also present an object detection based approach by introducing bounding boxes into the Skin -10 dataset. Our results show that object detection can help improve the accuracy of some skin disease classes.",
@@ -3545,7 +3560,8 @@
         "2026-11-26": 28,
         "2026-11-27": 28,
         "2026-11-28": 28,
-        "2026-11-29": 28
+        "2026-11-29": 28,
+        "2026-11-30": 28
       },
       "meta": {
         "abstract": "The COVID-19 pandemic has threatened global health. Many studies have applied deep convolutional neural networks (CNN) to recognize COVID-19 based on chest 3D computed tomography (CT). Recent works show that no model generalizes well across CT datasets from different countries, and manually designing models for specific datasets requires expertise;thus, neural architecture search (NAS) that aims to search models automatically has become an attractive solution. To reduce the search cost on large 3D CT datasets, most NAS-based works use the weight-sharing (WS) strategy to make all models share weights within a supernet;however, WS inevitably incurs search instability, leading to inaccurate model estimation. In this work, we propose an efficient Evolutionary Multi-objective ARchitecture Search (EMARS) framework. We propose a new objective, namely potential, which can help exploit promising models to indirectly reduce the number of models involved in weights training, thus alleviating search instability. We demonstrate that under objectives of accuracy and potential, EMARS can balance exploitation and exploration, i.e., reducing search time and finding better models. Our searched models are small and perform better than prior works on three public COVID-19 3D CT datasets.",
@@ -3804,7 +3820,8 @@
         "2026-11-26": 24,
         "2026-11-27": 24,
         "2026-11-28": 24,
-        "2026-11-29": 24
+        "2026-11-29": 24,
+        "2026-11-30": 24
       },
       "meta": {
         "authors": [
@@ -4067,7 +4084,8 @@
         "2026-11-26": 21,
         "2026-11-27": 21,
         "2026-11-28": 21,
-        "2026-11-29": 21
+        "2026-11-29": 21,
+        "2026-11-30": 21
       },
       "meta": {
         "authors": [
@@ -4333,7 +4351,8 @@
         "2026-11-26": 20,
         "2026-11-27": 20,
         "2026-11-28": 20,
-        "2026-11-29": 20
+        "2026-11-29": 20,
+        "2026-11-30": 20
       },
       "meta": {
         "authors": [
@@ -4602,7 +4621,8 @@
         "2026-11-26": 18,
         "2026-11-27": 18,
         "2026-11-28": 18,
-        "2026-11-29": 18
+        "2026-11-29": 18,
+        "2026-11-30": 18
       },
       "meta": {
         "authors": [
@@ -4863,7 +4883,8 @@
         "2026-11-26": 12,
         "2026-11-27": 12,
         "2026-11-28": 12,
-        "2026-11-29": 12
+        "2026-11-29": 12,
+        "2026-11-30": 12
       },
       "meta": {
         "authors": [
@@ -5120,7 +5141,8 @@
         "2026-11-26": 9,
         "2026-11-27": 9,
         "2026-11-28": 9,
-        "2026-11-29": 9
+        "2026-11-29": 9,
+        "2026-11-30": 9
       },
       "meta": {
         "_tried": "2026-11-27",
@@ -5319,7 +5341,8 @@
         "2026-11-26": 6,
         "2026-11-27": 6,
         "2026-11-28": 6,
-        "2026-11-29": 6
+        "2026-11-29": 6,
+        "2026-11-30": 6
       },
       "meta": {
         "abstract": "Large language models (LLMs) face significant challenges in sustaining long-term memory for agentic applications due to limited context windows. To address this limitation, many work has proposed diverse memory mechanisms to support long-term, multi-turn interactions, leveraging different approaches tailored to distinct memory storage objects, such as KV caches. In this survey, we present a unified taxonomy that organizes memory systems for long-context scenarios by decoupling memory abstractions from model-specific inference and training methods. We categorize LLM memory into three primary paradigms: natural language tokens, intermediate representations and parameters. For each paradigm, we organize existing methods by three management stages, including memory construction, update, and query, so that long-context memory mechanisms can be described in a consistent way across system designs, with their implementation choices and constraints made explicit. Finally, we outline key research directions for long-context memory system design.",
@@ -5595,7 +5618,8 @@
         "2026-11-26": 5,
         "2026-11-27": 6,
         "2026-11-28": 6,
-        "2026-11-29": 6
+        "2026-11-29": 6,
+        "2026-11-30": 6
       },
       "meta": {
         "authors": [
@@ -5857,7 +5881,8 @@
         "2026-11-26": 4,
         "2026-11-27": 4,
         "2026-11-28": 4,
-        "2026-11-29": 4
+        "2026-11-29": 4,
+        "2026-11-30": 4
       },
       "meta": {
         "authors": [
