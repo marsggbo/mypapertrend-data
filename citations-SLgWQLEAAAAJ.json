@@ -168,7 +168,9 @@
         "2026-12-18": 33,
         "2026-12-19": 33,
         "2026-12-20": 33,
-        "2026-12-21": 33
+        "2026-12-21": 33,
+        "2026-12-22": 33,
+        "2026-12-23": 33
       },
       "meta": {
         "abstract": "Online fraud substantially harms individuals and seniors are disproportionately targeted. While family is crucial for seniors, little research has empirically examined how they protect seniors against fraud. To address this gap, we employed an inductive thematic analysis of 124 posts and 16,872 comments on RedNote (Xiaohongshu), exploring the family support ecosystem for senior-targeted online fraud in China. We develop a taxonomy of senior-targeted online fraud from a familial perspective, revealing younger members often spot frauds hard for seniors to detect, such as unusual charges. Younger family members fulfill multiple safeguarding roles, including preventative measures, fraud identification, fraud persuasion, loss recovery, and education. They also encounter numerous challenges, such as seniors’ refusal of help and considerable mental and financial stress. Drawing on these, we develop a conceptual framework to characterize family support in senior-targeted fraud, and outline implications for researchers and practitioners to consider the broader stakeholder ecosystem and cultural aspects.",
@@ -269,7 +271,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {
         "abstract": "Posting help-seeking requests on social media has been broadly adopted by victims during natural disasters to look for urgent rescue and supplies. The help-seeking requests need to get sufficient public attention and be promptly routed to the intended target(s) for timely responses. However, the huge volume and diverse types of crisis-related posts on social media might limit help-seeking requests to receive adequate engagement and lead to their overwhelm. To understand this problem, this work proposes a mixed-methods approach to figure out the overwhelm situation of help-seeking requests, and individuals' and online communities' strategies to cope. We focused on the 2021 Henan Floods in China and collected 141,674 help-seeking posts with the keyword \"Henan Rainstorm Mutual Aid\" on a popular Chinese social media platform Weibo. The findings indicate that help-seeking posts confront critical challenges of both external overwhelm (i.e., an enormous number of non-help-seeking posts with the help-seeking-related keyword distracting public attention) and internal overwhelm (i.e., attention inequality with 5% help-seeking posts receiving more than 95% likes, comments, and shares). We discover linguistic and non-linguistic help-seeking strategies that could help to prevent the overwhelm, such as including contact information, disclosing situational vulnerabilities, using subjective narratives, and structuring help-seeking posts to a normalized syntax. We also illustrate how community members spontaneously work to prevent the overwhelm with their collective wisdom (e.g., norm development through discussion) and collaborative work (e.g., cross-community support). We reflect on how the findings enrich the literature in crisis informatics and raise design implications that facilitate effective help-seeking on social media during natural disasters.",
@@ -371,7 +375,9 @@
         "2026-12-18": 48,
         "2026-12-19": 48,
         "2026-12-20": 48,
-        "2026-12-21": 48
+        "2026-12-21": 48,
+        "2026-12-22": 48,
+        "2026-12-23": 48
       },
       "meta": {
         "abstract": "Mobile payment systems have become an infrastructural component in citizens' socio-economic life in China. The rapid shift to a cashless society demands vendors of all ages to quickly adapt themselves to the ubiquitous mobile payment era. However, how this trend may impact senior vendors, a group that typically uses less technology, remains unknown despite its significance in inclusive mobile payment design. This work aims to address this gap by investigating the challenges and strategies of senior vendors in mobile payment adoption. Particularly, we focus on a traditional low-resource setting with a large volume of senior vendors: street vending. We conduct a qualitative study incorporating field observations on 33 senior street vendors and semi-structured interviews with 15 of them (aged 53-78), and take Moneywork as an analytical lens to unpack their challenges in physical and social interactions. We find that senior street vendors are a group passively adopting mobile payments due to business requirements instead of recognizing their advantages. Vendors with relatively low digital literacy have to take an alternative method - using family members' QR codes - to run the business as family-dependent money receivers. With limited considerations for senior vendors' situational vulnerabilities, unexpected difficulties of payment confirmation emerge during transactions, such as reduced confirmation efficacy under noisy surroundings and degraded hearing. Transaction security issues also appear when mobile payment-based frauds target both confirmation interfaces (e.g., fake sounds of successful payment) and trust systems (e.g., showing half-done proof to flee without paying) in street vending. Finally, we raise a less visible yet critical concern of family-dependent vendors on the lost money freedom when their income flows into their families' wallets. We propose design implications for mobile payment systems to support more secure, efficient and accessible money collection services to underrepresented groups.",
@@ -933,7 +939,7 @@
         "2026-12-21": 0
       },
       "meta": {
-        "_tried": "2026-12-08",
+        "_tried": "2026-12-22",
         "abstract": "",
         "arxiv": "",
         "authors": [
@@ -1243,7 +1249,9 @@
         "2026-12-18": 35,
         "2026-12-19": 35,
         "2026-12-20": 35,
-        "2026-12-21": 35
+        "2026-12-21": 35,
+        "2026-12-22": 35,
+        "2026-12-23": 35
       },
       "meta": {
         "abstract": "With huge amounts of training data, deep learning has made great breakthroughs in many artificial intelligence (AI) applications. However, such large-scale data sets present computational challenges, requiring training to be distributed on a cluster equipped with accelerators like GPUs. With the fast increase of G PU computing power, the data communications among GPUs have become a potential bottleneck on the overall training performance. In this paper, we first propose a general directed acyclic graph (DAG) model to describe the distributed synchronous stochastic gradient descent (S-SG D) algorithm, which has been widely used in distributed deep learning frameworks. To understand the practical impact of data communications on training performance, we conduct extensive empirical studies on four state-of-the-art distributed deep learning frameworks (i.e., Caffe-MPI, CNTK, MXNet and TensorFlow) over multi-GPU and multi-node environments with different data communication techniques, including PCIe, NVLink, 10GbE, and InfiniBand. Through both analytical and experimental studies, we identify the potential bottlenecks and overheads that could be further optimized. At last, we make the data set of our experimental traces publicly available, which could be used to support simulation-based studies.",
@@ -1529,7 +1537,7 @@
         "2026-12-21": 0
       },
       "meta": {
-        "_tried": "2026-12-08",
+        "_tried": "2026-12-22",
         "abstract": "",
         "arxiv": "",
         "authors": [
@@ -2262,7 +2270,9 @@
         "2026-12-18": 164,
         "2026-12-19": 164,
         "2026-12-20": 164,
-        "2026-12-21": 164
+        "2026-12-21": 164,
+        "2026-12-22": 164,
+        "2026-12-23": 164
       },
       "meta": {
         "abstract": "Vehicular ad-hoc network enhances driving safety and enables various intelligent transportation applications by adopting the revolutionary vehicular wireless communication technology. This has attracted a lot of attentions from both academia and industry in recent years. Given the sophistication of vehicular manufacturing and the heterogeneity of intelligent transport terminals, performing vehicular authentication is of great importance. The existing schemes have largely considered vehicle security and authentication within a single administrative domain, which lacks supervision of the authority and entity in the intelligent transportation system. In this article, we propose a multidomain vehicular authentication architecture by introducing blockchain technique to build distributed trust and share cross-domain information among multiple administrative domains. To guarantee the anonymity and traceability, a pseudonym-based privacy-preserving authentication method is proposed. Specifically, considering the supervision of authority and the resilience to key escrow, we design a two-phase pseudonym distribution mechanism with the assistance of a roadside unit (RSU) proxy. We conduct in-depth security analysis by comparing with existing works and deploy experiments to show the efficiency and feasibility of the proposed scheme in the multidomain scenario.",
@@ -2646,7 +2656,9 @@
         "2026-12-18": 36,
         "2026-12-19": 36,
         "2026-12-20": 36,
-        "2026-12-21": 36
+        "2026-12-21": 36,
+        "2026-12-22": 36,
+        "2026-12-23": 36
       },
       "meta": {
         "_tried": "2026-12-09",
@@ -2847,7 +2859,9 @@
         "2026-12-18": 84,
         "2026-12-19": 84,
         "2026-12-20": 83,
-        "2026-12-21": 83
+        "2026-12-21": 83,
+        "2026-12-22": 83,
+        "2026-12-23": 84
       },
       "meta": {
         "abstract": "This article proposes a new closed-form design of wideband infinite impulse response digital integrators using numerical integration rules that are constructed via trigonometric interpolation. The proposed method can be used to design integrators satisfying prescribed frequency-domain specifications. Design examples with various specifications are given. Simulation comparisons with existing methods are presented to demonstrate the effectiveness of the new design method. The proposed method is experimentally verified on two real applications: 1) Rogowski current transducer and 2) strapdown inertial navigation system. The results show that our method can efficiently improve the integration bandwidth under low sampling rates compared to existing ones and, hence, is attractive for resource-constrained applications that require wideband integration.",
@@ -3047,7 +3061,9 @@
         "2026-12-18": 28,
         "2026-12-19": 28,
         "2026-12-20": 28,
-        "2026-12-21": 28
+        "2026-12-21": 28,
+        "2026-12-22": 28,
+        "2026-12-23": 28
       },
       "meta": {
         "abstract": "Abstract The work of adhesion (Wad), interfacial fracture toughness ( K I c int ), and electronic structure of the Fe(100)//MCs(100) (M = Ti and V) interfaces have been investigated by means of first-principles calculations. Considering two types of interfaces (type 1 and 2), two MCs (TiC and VC) and three different atomic stacking sequences (Fe-on-M, Fe-on-C and Bridge), totally twelve candidate interfacial configurations were analyzed. It is found that the Wad decreases with the order of Fe-on-C > Bridge > Fe-on-M. With the larger Wad, the type 2 Fe//MCs interfaces are more stable than type 1 Fe//MCs interfaces, in which the Fe-on-C site for type 2 Fe//VC interfaces belongs to the most stable interfacial configuration. Based on the Griffith's theory, the mechanical failure of both type 1 and type 2 Fe//TiC interfaces are more inclined to initiate at the interface. While for the Fe-on-C and Bridge site of both type 1 and type 2 Fe//VC interfaces, the mechanical failure will occur at the VC bulk phases rather than at the interface. Besides, the interfacial fracture toughness of Fe-on-C site for the type 2 Fe//VC structure is the best. The interfacial bonding character of Fe-on-C site for both Fe//TiC and Fe//VC interfaces have been investigated based on the electronic density of states and charge density difference. A mixed covalent/ionic/metallic bonding is revealed between iron and transition metal carbides. Further analysis of mulliken population and magnetic moment of interfacial atoms indicates that the Fe//VC interfaces show higher bonding strength than Fe//TiC interfaces.",
@@ -3347,7 +3363,9 @@
         "2026-12-18": 28,
         "2026-12-19": 28,
         "2026-12-20": 28,
-        "2026-12-21": 28
+        "2026-12-21": 28,
+        "2026-12-22": 28,
+        "2026-12-23": 28
       },
       "meta": {
         "abstract": "Bloodstains are often encountered at scenes of violent crime and have significant forensic value for criminal investigations. Blood is one of the most commonly encountered types of biological evidence and is the most commonly observed fingerprint contaminant. Presumptive tests are used to test blood stain and blood stained fingerprints are targeted with chemical enhancement methods, such as acid stains, including Acid Black 1, Acid Violet 17 or Acid Yellow 7. Although these techniques successfully visualise ridge detail, they are destructive, do not confirm the presence of blood and can have a negative impact on DNA sampling. A novel application of visible wavelength hyperspectral imaging (HSI) is used for the non-contact, non-destructive detection and identification of blood stained fingerprints on white tiles both before and after wet chemical enhancement using Acid Black 1. The identification was obtained in a non-contact and non-destructive manner, based on the unique visible absorption spectrum of haemoglobin between 400 and 500nm. Results from the exploration of the selectivity of the setup to detect blood against ten other non-blood protein contaminants are also presented. A direct comparison of the effectiveness of HSI with chemical enhancement using Acid Black 1 on white tiles is also shown.",
@@ -3450,7 +3468,7 @@
         "2026-12-21": 0
       },
       "meta": {
-        "_tried": "2026-12-08",
+        "_tried": "2026-12-22",
         "abstract": "",
         "arxiv": "",
         "authors": [
@@ -3549,7 +3567,9 @@
         "2026-12-18": 191,
         "2026-12-19": 191,
         "2026-12-20": 191,
-        "2026-12-21": 192
+        "2026-12-21": 192,
+        "2026-12-22": 192,
+        "2026-12-23": 192
       },
       "meta": {
         "abstract": "Federated learning utilizes various resources provided by participants to collaboratively train a global model, which potentially address the data privacy issue of machine learning. In such promising paradigm, the performance will be deteriorated without sufficient training data and other resources in the learning process. Thus, it is quite crucial to inspire more participants to contribute their valuable resources with some payments for federated learning. In this paper, we present a comprehensive survey of incentive schemes for federate learning. Specifically, we identify the incentive problem in federated learning and then provide a taxonomy for various schemes. Subsequently, we summarize the existing incentive mechanisms in terms of the main techniques, such as Stackelberg game, auction, contract theory, Shapley value, reinforcement learning, blockchain. By reviewing and comparing some impressive results, we figure out three directions for the future study.",
@@ -4142,7 +4162,9 @@
         "2026-12-18": 34,
         "2026-12-19": 34,
         "2026-12-20": 34,
-        "2026-12-21": 34
+        "2026-12-21": 34,
+        "2026-12-22": 34,
+        "2026-12-23": 34
       },
       "meta": {
         "abstract": "Abstract The present study aims to illustrate the evolutions of fault aperture during earthquake-induced fault deformation and the following fault healing process. We consider the coupled shear-flow properties of fault, and establish a DFN-fault model that contains a discrete fracture network (DFN) embedded with a deformable fault. The calculated equivalent permeability with varying shear displacement of the fault is compared with that of in-situ measurements in the Wenchuan earthquake fault zone. Based on the best-fitted shear displacement, the closure of fault aperture over time in the post-earthquake stage is calculated and presented. We define a dimensionless permeability and a dimensionless aperture that is the ratio of permeability/aperture at a certain shear displacement and a certain depth to their original values recorded after an initial earthquake. Our analysis suggests that the dimensionless permeability decreases over time following linear functions, while the dimensionless aperture decreases following quadratic functions in the post-earthquake stage. The ranges of dimensionless permeability increment during an earthquake and reduction afterward are approximately twice of those of dimensionless aperture increment and reduction, respectively. The results revealed an increasing manner of closure rates of the fault in each post-earthquake stage, which cannot be effectively accommodated by previous experimental observations and theoretical/numerical models that generally obtain decreasing closure rates over time. The unusually high hydraulic diffusivity measured in the fault zone implies strong water circulation that could result in rapid transport of mass/minerals of props, which added by precipitation on throat flow paths in the damage zone may be partially responsible to this difference.",
@@ -4245,7 +4267,9 @@
         "2026-12-18": 154,
         "2026-12-19": 154,
         "2026-12-20": 154,
-        "2026-12-21": 154
+        "2026-12-21": 154,
+        "2026-12-22": 154,
+        "2026-12-23": 154
       },
       "meta": {
         "_tried": "2026-12-09",
@@ -4347,7 +4371,9 @@
         "2026-12-18": 192,
         "2026-12-19": 192,
         "2026-12-20": 192,
-        "2026-12-21": 192
+        "2026-12-21": 192,
+        "2026-12-22": 192,
+        "2026-12-23": 192
       },
       "meta": {
         "abstract": "Call admission control is one of the key elements in ensuring the quality of serivce in mobile wireless networks. The traditional trunk reservation policy and its numerous variants give preferential treatment to the handoff calls over new arrivals by reserving a number of radio channels exclusively for handoffs. Such schemes, however, cannot adapt to changes in traffic pattern due to the static nature. This paper introduces a novel stable dynamic call admission control mechanism (SDCA), which can maximize the radio channel utilization subject to a predetermined bound on the call dropping probability. The novelties of the proposed mechanism are: 1) it is adaptive to wide range of system parameters and traffic conditions due to its dynamic nature; 2) the control is stable under overloading traffic conditions, thus can effectively deal with sudden traffic surges; 3) the admission policy is stochastic, thus spreading new arrivals evenly over a control period, and resulting in more effective and accurate control; and 4) the model takes into account the effects of limited channel capacity and time dependence on the call dropping probability, and the influences from nearest and next-nearest neighboring cells, which greatly improve the control precision. In addition, we introduce local control algorithms based on strictly local estimations of the needed traffic parameters, without requiring the status information exchange among different cells, which makes it very appealing in actual implementation. Most of the computational complexities lie in off-line precalculations, except for the nonlinear equation of the acceptance ratio, in which a coarse-grain numerical integration is shown to be sufficient for stochastic control. Extensive simulation results show that our scheme steadily satisfies the hard constraint on call dropping probability while maintaining a high channel throughput.",
@@ -4548,7 +4574,9 @@
         "2026-12-18": 28,
         "2026-12-19": 28,
         "2026-12-20": 28,
-        "2026-12-21": 28
+        "2026-12-21": 28,
+        "2026-12-22": 28,
+        "2026-12-23": 28
       },
       "meta": {
         "abstract": "",
@@ -4748,7 +4776,9 @@
         "2026-12-18": 32,
         "2026-12-19": 32,
         "2026-12-20": 32,
-        "2026-12-21": 32
+        "2026-12-21": 32,
+        "2026-12-22": 32,
+        "2026-12-23": 32
       },
       "meta": {
         "abstract": "The morphing wing has been studied for its advantage in tunable aerodynamics. In this paper, a soft wing skin that utilizing dielectric elastomer is designed to actuate a rigid airfoil for morphing performance. Quasi-linear and consistent actuation is achieved thanks to the silicone electrodes and pure shear configuration. An electro-aerodynamics model is established, based on simulation and multi-field coupling theory, where stability behavior is analyzed for stable deformation in the morphing process. Experiments verify a large bending angle over 30° in the clockwise direction, along with a blocking force exceeding 500 mN under 6500 V actuation.",
@@ -4852,7 +4882,9 @@
         "2026-12-18": 307,
         "2026-12-19": 307,
         "2026-12-20": 307,
-        "2026-12-21": 307
+        "2026-12-21": 307,
+        "2026-12-22": 307,
+        "2026-12-23": 307
       },
       "meta": {
         "_tried": "2026-12-11",
@@ -5058,7 +5090,9 @@
         "2026-12-18": 182,
         "2026-12-19": 182,
         "2026-12-20": 182,
-        "2026-12-21": 182
+        "2026-12-21": 182,
+        "2026-12-22": 182,
+        "2026-12-23": 182
       },
       "meta": {
         "abstract": "Edge computing (EC) is an emerging paradigm that extends cloud computing by pushing computing resources onto edge servers that are attached to base stations or access points at the edge of the cloud in close proximity with end-users. Due to edge servers’ geographic distribution, the EC paradigm is challenged by many new security threats, including the notorious distributed Denial-of-Service (DDoS) attack. In the EC environment, edge servers usually have constrained processing capacities due to their limited sizes. Thus, they are particularly vulnerable to DDoS attacks. DDoS attacks in the EC environment render existing DDoS mitigation approaches obsolete with its new characteristics. In this article, we make the first attempt to tackle the edge DDoS mitigation (EDM) problem. We model it as a constraint optimization problem and prove its <inline-formula><tex-math notation=\"LaTeX\">$\\mathcal {NP}$</tex-math><alternatives><mml:math><mml:mi mathvariant=\"script\">NP</mml:mi></mml:math><inline-graphic xlink:href=\"he-ieq1-3055559.gif\"/></alternatives></inline-formula>-hardness. To solve this problem, we propose an optimal approach named EDMOpti and a novel game-theoretical approach named EDMGame for mitigating edge DDoS attacks. EDMGame formulates the EDM problem as a potential EDM Game that admits a Nash equilibrium and employs a decentralized algorithm to find the Nash equilibrium as the solution to the EDM problem. Through theoretical analysis and experimental evaluation, we demonstrate that our approaches can solve the EDM problem effectively and efficiently.",
@@ -5165,6 +5199,7 @@
         "2026-12-21": 6
       },
       "meta": {
+        "_tried": "2026-12-22",
         "abstract": "",
         "arxiv": "",
         "authors": [
@@ -5366,7 +5401,9 @@
         "2026-12-18": 74,
         "2026-12-19": 74,
         "2026-12-20": 74,
-        "2026-12-21": 74
+        "2026-12-21": 74,
+        "2026-12-22": 74,
+        "2026-12-23": 74
       },
       "meta": {
         "_tried": "2026-12-20",
@@ -5569,7 +5606,9 @@
         "2026-12-18": 48,
         "2026-12-19": 48,
         "2026-12-20": 48,
-        "2026-12-21": 48
+        "2026-12-21": 48,
+        "2026-12-22": 48,
+        "2026-12-23": 48
       },
       "meta": {
         "abstract": "",
@@ -5670,7 +5709,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {
         "_tried": "2026-12-09"
@@ -5762,6 +5803,7 @@
         "2026-12-21": 19
       },
       "meta": {
+        "_tried": "2026-12-22",
         "abstract": "",
         "arxiv": "",
         "authors": [
@@ -6163,6 +6205,7 @@
         "2026-12-21": 5
       },
       "meta": {
+        "_tried": "2026-12-22",
         "abstract": "",
         "arxiv": "",
         "authors": [
@@ -6263,7 +6306,9 @@
         "2026-12-18": 358,
         "2026-12-19": 358,
         "2026-12-20": 358,
-        "2026-12-21": 358
+        "2026-12-21": 358,
+        "2026-12-22": 358,
+        "2026-12-23": 358
       },
       "meta": {
         "abstract": "",
@@ -6364,10 +6409,12 @@
         "2026-12-18": 39,
         "2026-12-19": 39,
         "2026-12-20": 39,
-        "2026-12-21": 39
+        "2026-12-21": 39,
+        "2026-12-22": 39,
+        "2026-12-23": 39
       },
       "meta": {
-        "_tried": "2026-12-02",
+        "_tried": "2026-12-21",
         "abstract": "",
         "arxiv": "",
         "authors": [
@@ -6863,7 +6910,9 @@
         "2026-12-18": 32,
         "2026-12-19": 32,
         "2026-12-20": 32,
-        "2026-12-21": 32
+        "2026-12-21": 32,
+        "2026-12-22": 32,
+        "2026-12-23": 32
       },
       "meta": {
         "abstract": "",
@@ -6964,7 +7013,9 @@
         "2026-12-18": 28,
         "2026-12-19": 28,
         "2026-12-20": 28,
-        "2026-12-21": 28
+        "2026-12-21": 28,
+        "2026-12-22": 28,
+        "2026-12-23": 28
       },
       "meta": {
         "abstract": "",
@@ -7064,7 +7115,7 @@
         "2026-12-21": 0
       },
       "meta": {
-        "_tried": "2026-12-02",
+        "_tried": "2026-12-22",
         "abstract": "",
         "arxiv": "",
         "authors": [
@@ -7265,6 +7316,7 @@
         "2026-12-21": 21
       },
       "meta": {
+        "_tried": "2026-12-21",
         "abstract": "",
         "arxiv": "",
         "authors": [
@@ -7365,7 +7417,7 @@
         "2026-12-21": 13
       },
       "meta": {
-        "_tried": "2026-12-04",
+        "_tried": "2026-12-22",
         "abstract": "",
         "arxiv": "",
         "authors": [
@@ -7561,7 +7613,7 @@
         "2026-12-21": 7
       },
       "meta": {
-        "_tried": "2026-12-04",
+        "_tried": "2026-12-21",
         "abstract": "",
         "arxiv": "",
         "authors": [
@@ -7862,7 +7914,9 @@
         "2026-12-18": 31,
         "2026-12-19": 31,
         "2026-12-20": 31,
-        "2026-12-21": 31
+        "2026-12-21": 31,
+        "2026-12-22": 31,
+        "2026-12-23": 31
       },
       "meta": {
         "_tried": "2026-12-08",
@@ -7965,7 +8019,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {
         "abstract": "",
@@ -8353,7 +8409,9 @@
         "2026-12-18": 77,
         "2026-12-19": 77,
         "2026-12-20": 77,
-        "2026-12-21": 78
+        "2026-12-21": 78,
+        "2026-12-22": 78,
+        "2026-12-23": 78
       },
       "meta": {
         "abstract": "Nowadays, large and complex deep learning (DL) models are increasingly trained in a distributed manner across multiple worker machines, in which extensive communications between workers pose serious scaling problems. In this article, we present a quantitative survey of communication optimization techniques for data parallel distributed DL. We first identify the major communication challenges and classify the existing solutions into three levels, namely the learning algorithm, the system architecture, and the network infrastructure. We present the state-of-the-art communication optimization techniques and conduct a comparative study of seven common lossless distributed DL methods on a 32-GPU cluster with 100Gb/s InfiniBand (IB). We show that the DL models with low model intensity (such as BERT and BERT-Large) are difficult to scale out even with the best available lossless algorithm over 100Gb/s IB; and the system architecture and scheduling algorithms have a critical impact on the scaling property. We conclude the article with discussions of open issues for further investigation.",
@@ -8456,7 +8514,9 @@
         "2026-12-18": 36,
         "2026-12-19": 36,
         "2026-12-20": 36,
-        "2026-12-21": 36
+        "2026-12-21": 36,
+        "2026-12-22": 36,
+        "2026-12-23": 36
       },
       "meta": {
         "abstract": "Federated Learning (FL) enables potentially a large number of clients to collaboratively train a global model with the coordination of a central cloud server without exposing client raw data. However, the FL model convergence performance, often measured by the job completion time, is hindered by two critical factors: non independent and identically distributed (non-IID) data across clients and the straggler effect. In this work, we propose a clustered FL framework, MCFL, to minimize the job completion time by mitigating the influence of non-IID data and the straggler effect while guaranteeing the FL model convergence performance. MCFL builds upon a two-stage operation: i) a clustering algorithm constructs clusters, each containing clients with similar computing and communications capabilities to combat the straggler effect within a cluster; ii) a deep reinforcement learning (DRL) algorithm based on soft actor-critic with discrete actions intelligently selects a subset of clients from each cluster to mitigate the impact of non-IID data, and derives the number of intra-cluster aggregation iterations for each cluster to reduce the straggler effect among clusters. Extensive testbed experiments are conducted under various configurations to verify the efficacy of MCFL. The results show that MCFL can reduce the job completion time by up to 70% compared with three state-of-the-art FL frameworks.",
@@ -8560,7 +8620,9 @@
         "2026-12-18": 42,
         "2026-12-19": 42,
         "2026-12-20": 42,
-        "2026-12-21": 42
+        "2026-12-21": 42,
+        "2026-12-22": 42,
+        "2026-12-23": 42
       },
       "meta": {
         "_tried": "2026-12-04"
@@ -9258,7 +9320,9 @@
         "2026-12-18": 33,
         "2026-12-19": 33,
         "2026-12-20": 33,
-        "2026-12-21": 33
+        "2026-12-21": 33,
+        "2026-12-22": 33,
+        "2026-12-23": 33
       },
       "meta": {
         "abstract": "",
@@ -9815,7 +9879,9 @@
         "2026-12-18": 514,
         "2026-12-19": 514,
         "2026-12-20": 514,
-        "2026-12-21": 515
+        "2026-12-21": 515,
+        "2026-12-22": 515,
+        "2026-12-23": 515
       },
       "meta": {
         "abstract": "In this article we present a survey of transport protocols for wireless sensor networks (WSNs). We first highlight several unique aspects of WSNs, and describe the basic design criteria and challenges of transport protocols, including energy-efficiency, quality of service, reliability, and congestion control. We then provide a summary and comparison of existing transport protocols for WSNs. Finally, we discuss several open research problems.",
@@ -9918,7 +9984,9 @@
         "2026-12-18": 277,
         "2026-12-19": 277,
         "2026-12-20": 277,
-        "2026-12-21": 277
+        "2026-12-21": 277,
+        "2026-12-22": 277,
+        "2026-12-23": 278
       },
       "meta": {
         "_tried": "2026-12-05"
@@ -10108,7 +10176,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {
         "abstract": "Engineering a highly tumor microenvironment-responsive nanoplatform toward effective chemotherapy has always been a challenge in targeted cancer treatment. Metal-organic frameworks are a promising delivery system to reformulate previously approved drugs for enhanced chemotherapy, such as disulfiram (DSF). Herein, a tumor microenvironment-activated metal-organic framework–based nanoplatform DSF@MOF-199@FA has been fabricated to realize amplified oxidative stress–induced enhanced chemotherapy. Our results unveil that the copper ions and DSF released by DSF@MOF-199@FA in an acidic environment can be converted into toxic bis(N, N-diethyl dithiocarbamate) copper and then induce cell apoptosis. Simultaneously, we determined that the apoptosis outcome is further promoted by amplified oxidative stress through effective generation of reactive oxygen species and GSH elimination. In conclusion, this work provides a promising platform for effective anticancer treatment.",
@@ -10214,7 +10284,9 @@
         "2026-12-18": 44,
         "2026-12-19": 44,
         "2026-12-20": 44,
-        "2026-12-21": 44
+        "2026-12-21": 44,
+        "2026-12-22": 44,
+        "2026-12-23": 44
       },
       "meta": {
         "abstract": "",
@@ -10317,7 +10389,9 @@
         "2026-12-18": 38,
         "2026-12-19": 38,
         "2026-12-20": 39,
-        "2026-12-21": 39
+        "2026-12-21": 39,
+        "2026-12-22": 39,
+        "2026-12-23": 39
       },
       "meta": {
         "abstract": "Federated learning allows multiple clients to collaboratively train a global model without revealing their private data. Despite its success in many applications, it remains a challenge to prevent malicious clients to corrupt the global model through uploading incorrect model updates. Hence, one critical issue arises in how to validate the training is truly conducted on legitimate neural networks. To address the issue, we propose VPNNT, a zero-knowledge proof scheme for neural network backpropagation. VPNNT enables each client to prove to others that the model updates (gradients) are indeed calculated on the global model of the previous round, without leaking any information about the client's private training data. Our proof scheme is generally applicable to any type of neural network. Different from conventional verification schemes constructing neural network operations by gate-level circuits, we improve verification efficiency by formulating the training process using custom gates — matrix operations, and apply an optimized linear time zero knowledge protocol for verification. Thanks to the recursive structure of neural network backward propagation, common custom gates are combined in verification thereby reducing prover and verifier costs over conventional zero knowledge proofs. Experimental results show that VPNNT is a lightweighted verification scheme for neural network backpropagation with an improved prove time, verification time and proof size.",
@@ -10645,7 +10719,9 @@
         "2026-12-18": 51,
         "2026-12-19": 51,
         "2026-12-20": 51,
-        "2026-12-21": 51
+        "2026-12-21": 51,
+        "2026-12-22": 51,
+        "2026-12-23": 51
       },
       "meta": {
         "abstract": "This paper studies the active queue management (AQM) in high-speed routers. One of the original and popularly implemented AQM algorithms is random early detection (RED). But it is hard to configure the parameters involved in RED. Although there are some new TCP-modeling based approaches to overcome this, they really show some instability under such dynamical environments with diverse connections (adaptive or non- adaptive, short or long), link rate, RTT, and buffer size. The major reason is that these approaches are primarily based on TCP model, which has some mismatches under dynamical environment. Since fuzzy-logic control does not need precise control model, it may be suitable for such environment. This paper designs an adaptive fuzzy-based control algorithm (AFRED), which computes the packet drop (or marking) probability according to pre-configured fuzzy logic using the instant queue length as input variable. The important feature of AFRED is that it also designs an adaptive mechanism to dynamically readjust the fuzzy rule so as to make AFRED itself extensively stable for many dynamic environments. Simulation results show that AFRED can effectively and stably control the queue length to the expected value or so. Compared with RED and PI algorithm, AFRED obtains higher goodput and stable queue length than RED and PI, even if introducing UDP flows.",
@@ -11603,7 +11679,9 @@
         "2026-12-18": 41,
         "2026-12-19": 41,
         "2026-12-20": 41,
-        "2026-12-21": 41
+        "2026-12-21": 41,
+        "2026-12-22": 41,
+        "2026-12-23": 41
       },
       "meta": {
         "_tried": "2026-12-07",
@@ -11894,7 +11972,9 @@
         "2026-12-18": 119,
         "2026-12-19": 119,
         "2026-12-20": 119,
-        "2026-12-21": 120
+        "2026-12-21": 120,
+        "2026-12-22": 120,
+        "2026-12-23": 122
       },
       "meta": {
         "_tried": "2026-12-10"
@@ -11984,7 +12064,9 @@
         "2026-12-18": 55,
         "2026-12-19": 55,
         "2026-12-20": 55,
-        "2026-12-21": 55
+        "2026-12-21": 55,
+        "2026-12-22": 55,
+        "2026-12-23": 55
       },
       "meta": {
         "abstract": "Haze has a serious impact on the outdoor optical imaging systems, and it will result in image blurring, color shift, and saturation reduction. Recently, many single image dehazing algorithms have been proposed for practical applications, such as surveillance. However, since the widely-used global atmospheric light in image dehazing fails to well describe the local illumination differences of images, these algorithms fail to well adapt to scenes with different haze concentrations and lighting conditions. Therefore, this paper proposes an adaptive single image dehazing algorithm using joint local-global illumination adjustment. A local illumination estimation for hazy image is proposed to replace the global atmospheric light constant in the atmospheric scattering model, and it can better adapt to the local differences of image illumination. Correspondingly, the global atmospheric light constant is proposed to be utilized to adaptively compensate the illumination intensity, which may better overcome the dark illumination problem within the dehazed image. The experimental results demonstrate that the proposed algorithm can outperform the state-of-the-art algorithms in terms of not only the dehazing effect but also the adaptability.",
@@ -12087,7 +12169,9 @@
         "2026-12-18": 246,
         "2026-12-19": 246,
         "2026-12-20": 246,
-        "2026-12-21": 246
+        "2026-12-21": 246,
+        "2026-12-22": 246,
+        "2026-12-23": 246
       },
       "meta": {
         "_tried": "2026-12-10"
@@ -12474,7 +12558,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {
         "abstract": "",
@@ -12880,7 +12966,9 @@
         "2026-12-18": 70,
         "2026-12-19": 70,
         "2026-12-20": 70,
-        "2026-12-21": 70
+        "2026-12-21": 70,
+        "2026-12-22": 70,
+        "2026-12-23": 70
       },
       "meta": {
         "_tried": "2026-12-12"
@@ -13059,7 +13147,9 @@
         "2026-12-18": 67,
         "2026-12-19": 67,
         "2026-12-20": 67,
-        "2026-12-21": 67
+        "2026-12-21": 67,
+        "2026-12-22": 67,
+        "2026-12-23": 67
       },
       "meta": {
         "_tried": "2026-12-13",
@@ -13160,7 +13250,8 @@
         "2026-12-18": 22,
         "2026-12-19": 22,
         "2026-12-20": 22,
-        "2026-12-21": 22
+        "2026-12-21": 22,
+        "2026-12-23": 23
       },
       "meta": {
         "abstract": "",
@@ -13750,7 +13841,9 @@
         "2026-12-18": 105,
         "2026-12-19": 105,
         "2026-12-20": 105,
-        "2026-12-21": 105
+        "2026-12-21": 105,
+        "2026-12-22": 105,
+        "2026-12-23": 105
       },
       "meta": {
         "_tried": "2026-11-12"
@@ -13939,7 +14032,9 @@
         "2026-12-18": 58,
         "2026-12-19": 58,
         "2026-12-20": 58,
-        "2026-12-21": 58
+        "2026-12-21": 58,
+        "2026-12-22": 58,
+        "2026-12-23": 58
       },
       "meta": {
         "_tried": "2026-11-13"
@@ -14028,7 +14123,9 @@
         "2026-12-18": 23,
         "2026-12-19": 23,
         "2026-12-20": 23,
-        "2026-12-21": 23
+        "2026-12-21": 23,
+        "2026-12-22": 23,
+        "2026-12-23": 23
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:V1nBLc0XvGsC",
@@ -14201,7 +14298,9 @@
         "2026-12-18": 54,
         "2026-12-19": 54,
         "2026-12-20": 54,
-        "2026-12-21": 54
+        "2026-12-21": 54,
+        "2026-12-22": 54,
+        "2026-12-23": 54
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:L8Ckcad2t8MC",
@@ -14373,7 +14472,9 @@
         "2026-12-18": 23,
         "2026-12-19": 23,
         "2026-12-20": 24,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:TkcythnwBekC",
@@ -14460,7 +14561,9 @@
         "2026-12-18": 24,
         "2026-12-19": 24,
         "2026-12-20": 24,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:s4ZCQV4ZeEwC",
@@ -14805,7 +14908,9 @@
         "2026-12-18": 63,
         "2026-12-19": 63,
         "2026-12-20": 63,
-        "2026-12-21": 63
+        "2026-12-21": 63,
+        "2026-12-22": 63,
+        "2026-12-23": 63
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:9ZlFYXVOiuMC",
@@ -14980,7 +15085,9 @@
         "2026-12-18": 88,
         "2026-12-19": 88,
         "2026-12-20": 88,
-        "2026-12-21": 88
+        "2026-12-21": 88,
+        "2026-12-22": 88,
+        "2026-12-23": 88
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:YFjsv_pBGBYC",
@@ -15068,7 +15175,9 @@
         "2026-12-18": 148,
         "2026-12-19": 148,
         "2026-12-20": 148,
-        "2026-12-21": 148
+        "2026-12-21": 148,
+        "2026-12-22": 148,
+        "2026-12-23": 148
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:_FxGoFyzp5QC",
@@ -15156,7 +15265,9 @@
         "2026-12-18": 104,
         "2026-12-19": 104,
         "2026-12-20": 104,
-        "2026-12-21": 104
+        "2026-12-21": 104,
+        "2026-12-22": 104,
+        "2026-12-23": 104
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:8k81kl-MbHgC",
@@ -15244,7 +15355,9 @@
         "2026-12-18": 128,
         "2026-12-19": 128,
         "2026-12-20": 128,
-        "2026-12-21": 128
+        "2026-12-21": 128,
+        "2026-12-22": 128,
+        "2026-12-23": 128
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:LkGwnXOMwfcC",
@@ -15416,7 +15529,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Eu_4uSHeUgAC",
@@ -15588,7 +15703,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:NVvf8e-c9oUC",
@@ -15675,7 +15792,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:n2-E7RgC0qoC",
@@ -15909,7 +16028,9 @@
         "2026-12-18": 64,
         "2026-12-19": 64,
         "2026-12-20": 64,
-        "2026-12-21": 64
+        "2026-12-21": 64,
+        "2026-12-22": 64,
+        "2026-12-23": 64
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:xDxl5loe2-EC",
@@ -15996,7 +16117,9 @@
         "2026-12-18": 34,
         "2026-12-19": 34,
         "2026-12-20": 34,
-        "2026-12-21": 34
+        "2026-12-21": 34,
+        "2026-12-22": 34,
+        "2026-12-23": 34
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:MLH2VaVdO9oC",
@@ -16341,7 +16464,9 @@
         "2026-12-18": 167,
         "2026-12-19": 167,
         "2026-12-20": 167,
-        "2026-12-21": 167
+        "2026-12-21": 167,
+        "2026-12-22": 167,
+        "2026-12-23": 167
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:AdBFlfKQu2MC",
@@ -16513,7 +16638,9 @@
         "2026-12-18": 36,
         "2026-12-19": 36,
         "2026-12-20": 36,
-        "2026-12-21": 36
+        "2026-12-21": 36,
+        "2026-12-22": 36,
+        "2026-12-23": 36
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:jOSU5RI2hQIC",
@@ -16601,7 +16728,9 @@
         "2026-12-18": 110,
         "2026-12-19": 110,
         "2026-12-20": 110,
-        "2026-12-21": 110
+        "2026-12-21": 110,
+        "2026-12-22": 110,
+        "2026-12-23": 110
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:mVmsd5A6BfQC",
@@ -16689,7 +16818,9 @@
         "2026-12-18": 95,
         "2026-12-19": 95,
         "2026-12-20": 95,
-        "2026-12-21": 95
+        "2026-12-21": 95,
+        "2026-12-22": 95,
+        "2026-12-23": 95
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:NaGl4SEjCO4C",
@@ -16947,7 +17078,9 @@
         "2026-12-18": 193,
         "2026-12-19": 193,
         "2026-12-20": 193,
-        "2026-12-21": 193
+        "2026-12-21": 193,
+        "2026-12-22": 193,
+        "2026-12-23": 193
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:IjCSPb-OGe4C",
@@ -17034,7 +17167,9 @@
         "2026-12-18": 34,
         "2026-12-19": 34,
         "2026-12-20": 34,
-        "2026-12-21": 34
+        "2026-12-21": 34,
+        "2026-12-22": 34,
+        "2026-12-23": 34
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:aCKekNe3-A4C",
@@ -17377,7 +17512,9 @@
         "2026-12-18": 46,
         "2026-12-19": 46,
         "2026-12-20": 46,
-        "2026-12-21": 46
+        "2026-12-21": 46,
+        "2026-12-22": 46,
+        "2026-12-23": 46
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:4JMBOYKVnBMC",
@@ -18102,7 +18239,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:NhqRSupF_l8C",
@@ -18472,7 +18611,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 26,
-        "2026-12-21": 26
+        "2026-12-21": 26,
+        "2026-12-22": 26,
+        "2026-12-23": 26
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:4LBiPsOwMHYC",
@@ -18560,7 +18701,9 @@
         "2026-12-18": 56,
         "2026-12-19": 56,
         "2026-12-20": 56,
-        "2026-12-21": 56
+        "2026-12-21": 56,
+        "2026-12-22": 56,
+        "2026-12-23": 56
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:iEoCnZ8BJ4AC",
@@ -18648,7 +18791,9 @@
         "2026-12-18": 67,
         "2026-12-19": 67,
         "2026-12-20": 67,
-        "2026-12-21": 67
+        "2026-12-21": 67,
+        "2026-12-22": 67,
+        "2026-12-23": 67
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:hCL3L1PZPloC",
@@ -19418,7 +19563,9 @@
         "2026-12-18": 38,
         "2026-12-19": 38,
         "2026-12-20": 38,
-        "2026-12-21": 38
+        "2026-12-21": 38,
+        "2026-12-22": 38,
+        "2026-12-23": 38
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:a0OBvERweLwC",
@@ -19506,7 +19653,9 @@
         "2026-12-18": 61,
         "2026-12-19": 61,
         "2026-12-20": 61,
-        "2026-12-21": 61
+        "2026-12-21": 61,
+        "2026-12-22": 61,
+        "2026-12-23": 61
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:KWzIFqRkAKkC",
@@ -20105,7 +20254,9 @@
         "2026-12-18": 40,
         "2026-12-19": 40,
         "2026-12-20": 40,
-        "2026-12-21": 40
+        "2026-12-21": 40,
+        "2026-12-22": 40,
+        "2026-12-23": 40
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:7nritDDbanUC",
@@ -20192,7 +20343,9 @@
         "2026-12-18": 32,
         "2026-12-19": 32,
         "2026-12-20": 32,
-        "2026-12-21": 32
+        "2026-12-21": 32,
+        "2026-12-22": 32,
+        "2026-12-23": 32
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Said4mMTsmcC",
@@ -20618,7 +20771,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:vGVSmY4B7dEC",
@@ -20874,7 +21029,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 26,
-        "2026-12-21": 26
+        "2026-12-21": 26,
+        "2026-12-22": 26,
+        "2026-12-23": 26
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:c9MN4jr3zw0C",
@@ -21046,7 +21203,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:zAyHUgvcU_QC",
@@ -21389,7 +21548,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:rNpifYW4lDkC",
@@ -21476,7 +21637,9 @@
         "2026-12-18": 32,
         "2026-12-19": 32,
         "2026-12-20": 32,
-        "2026-12-21": 32
+        "2026-12-21": 32,
+        "2026-12-22": 32,
+        "2026-12-23": 32
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:18Won3qxodcC",
@@ -21821,7 +21984,9 @@
         "2026-12-18": 62,
         "2026-12-19": 62,
         "2026-12-20": 62,
-        "2026-12-21": 62
+        "2026-12-21": 62,
+        "2026-12-22": 62,
+        "2026-12-23": 62
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:r0BpntZqJG4C",
@@ -22077,7 +22242,9 @@
         "2026-12-18": 176,
         "2026-12-19": 176,
         "2026-12-20": 176,
-        "2026-12-21": 176
+        "2026-12-21": 176,
+        "2026-12-22": 176,
+        "2026-12-23": 176
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:YsMSGLbcyi4C",
@@ -22251,7 +22418,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:fILhpA0PAsEC",
@@ -22424,7 +22593,9 @@
         "2026-12-18": 45,
         "2026-12-19": 45,
         "2026-12-20": 46,
-        "2026-12-21": 46
+        "2026-12-21": 46,
+        "2026-12-22": 46,
+        "2026-12-23": 48
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:GfVDiCnihH0C",
@@ -22511,7 +22682,9 @@
         "2026-12-18": 24,
         "2026-12-19": 24,
         "2026-12-20": 24,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:EWj5p7SzEqAC",
@@ -22683,7 +22856,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 28,
-        "2026-12-21": 28
+        "2026-12-21": 28,
+        "2026-12-22": 28,
+        "2026-12-23": 28
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:RqjVAqjNLL8C",
@@ -23922,7 +24097,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 26,
-        "2026-12-21": 26
+        "2026-12-21": 26,
+        "2026-12-22": 26,
+        "2026-12-23": 26
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:K8XpiWYAYk8C",
@@ -24182,7 +24359,9 @@
         "2026-12-18": 134,
         "2026-12-19": 134,
         "2026-12-20": 136,
-        "2026-12-21": 136
+        "2026-12-21": 136,
+        "2026-12-22": 136,
+        "2026-12-23": 137
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:F3rHZ6KMyv0C",
@@ -24269,7 +24448,9 @@
         "2026-12-18": 28,
         "2026-12-19": 28,
         "2026-12-20": 28,
-        "2026-12-21": 28
+        "2026-12-21": 28,
+        "2026-12-22": 28,
+        "2026-12-23": 28
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:7DJsn6tmoAwC",
@@ -24781,7 +24962,9 @@
         "2026-12-18": 43,
         "2026-12-19": 43,
         "2026-12-20": 43,
-        "2026-12-21": 43
+        "2026-12-21": 43,
+        "2026-12-22": 43,
+        "2026-12-23": 42
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:KazjpF4zuZIC",
@@ -25633,7 +25816,9 @@
         "2026-12-18": 176,
         "2026-12-19": 176,
         "2026-12-20": 176,
-        "2026-12-21": 176
+        "2026-12-21": 176,
+        "2026-12-22": 176,
+        "2026-12-23": 176
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:_Re3VWB3Y0AC",
@@ -25720,7 +25905,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 26,
-        "2026-12-21": 26
+        "2026-12-21": 26,
+        "2026-12-22": 26,
+        "2026-12-23": 26
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:hVd5agGqjXwC",
@@ -25808,7 +25995,9 @@
         "2026-12-18": 699,
         "2026-12-19": 699,
         "2026-12-20": 700,
-        "2026-12-21": 700
+        "2026-12-21": 700,
+        "2026-12-22": 700,
+        "2026-12-23": 700
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:1DepXQxl6QcC",
@@ -26008,7 +26197,9 @@
         "2026-12-18": 55,
         "2026-12-19": 55,
         "2026-12-20": 55,
-        "2026-12-21": 55
+        "2026-12-21": 55,
+        "2026-12-22": 55,
+        "2026-12-23": 55
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:XdwVV_xN3QMC",
@@ -26181,7 +26372,9 @@
         "2026-12-18": 84,
         "2026-12-19": 84,
         "2026-12-20": 84,
-        "2026-12-21": 84
+        "2026-12-21": 84,
+        "2026-12-22": 84,
+        "2026-12-23": 84
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Zh0EY9V9P6UC",
@@ -26269,7 +26462,9 @@
         "2026-12-18": 47,
         "2026-12-19": 47,
         "2026-12-20": 46,
-        "2026-12-21": 46
+        "2026-12-21": 46,
+        "2026-12-22": 46,
+        "2026-12-23": 47
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:9B7TFSB9VSQC",
@@ -26357,7 +26552,9 @@
         "2026-12-18": 169,
         "2026-12-19": 169,
         "2026-12-20": 169,
-        "2026-12-21": 169
+        "2026-12-21": 169,
+        "2026-12-22": 169,
+        "2026-12-23": 169
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:4fGpz3EwCPoC",
@@ -26444,7 +26641,9 @@
         "2026-12-18": 37,
         "2026-12-19": 37,
         "2026-12-20": 39,
-        "2026-12-21": 39
+        "2026-12-21": 39,
+        "2026-12-22": 39,
+        "2026-12-23": 39
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:trYr8YtkG4UC",
@@ -26874,7 +27073,9 @@
         "2026-12-18": 101,
         "2026-12-19": 101,
         "2026-12-20": 101,
-        "2026-12-21": 101
+        "2026-12-21": 101,
+        "2026-12-22": 101,
+        "2026-12-23": 101
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:53tJ1FdZAwMC",
@@ -26962,7 +27163,9 @@
         "2026-12-18": 245,
         "2026-12-19": 245,
         "2026-12-20": 245,
-        "2026-12-21": 245
+        "2026-12-21": 245,
+        "2026-12-22": 245,
+        "2026-12-23": 245
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:6fuCfRS4dzIC",
@@ -27135,7 +27338,9 @@
         "2026-12-18": 123,
         "2026-12-19": 123,
         "2026-12-20": 123,
-        "2026-12-21": 123
+        "2026-12-21": 123,
+        "2026-12-22": 123,
+        "2026-12-23": 123
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:-By0BrS97s8C",
@@ -27723,7 +27928,9 @@
         "2026-12-18": 24,
         "2026-12-19": 24,
         "2026-12-20": 24,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:zjq2cL48SfsC",
@@ -29341,7 +29548,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 26,
-        "2026-12-21": 26
+        "2026-12-21": 26,
+        "2026-12-22": 26,
+        "2026-12-23": 26
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:ob51Qx4ddQ4C",
@@ -29512,7 +29721,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:9U6a4ZeTB_UC",
@@ -30108,7 +30319,9 @@
         "2026-12-18": 50,
         "2026-12-19": 50,
         "2026-12-20": 51,
-        "2026-12-21": 51
+        "2026-12-21": 51,
+        "2026-12-22": 51,
+        "2026-12-23": 51
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:eR6iK5cjJ8UC",
@@ -30367,7 +30580,9 @@
         "2026-12-18": 2150,
         "2026-12-19": 2150,
         "2026-12-20": 2151,
-        "2026-12-21": 2151
+        "2026-12-21": 2151,
+        "2026-12-22": 2151,
+        "2026-12-23": 2151
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:u5HHmVD_uO8C",
@@ -30540,7 +30755,9 @@
         "2026-12-18": 287,
         "2026-12-19": 287,
         "2026-12-20": 287,
-        "2026-12-21": 287
+        "2026-12-21": 287,
+        "2026-12-22": 287,
+        "2026-12-23": 287
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:zYLM7Y9cAGgC",
@@ -30628,7 +30845,9 @@
         "2026-12-18": 165,
         "2026-12-19": 165,
         "2026-12-20": 165,
-        "2026-12-21": 165
+        "2026-12-21": 165,
+        "2026-12-22": 165,
+        "2026-12-23": 165
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:vtsb3mgoJX0C",
@@ -30716,7 +30935,9 @@
         "2026-12-18": 81,
         "2026-12-19": 81,
         "2026-12-20": 81,
-        "2026-12-21": 81
+        "2026-12-21": 81,
+        "2026-12-22": 81,
+        "2026-12-23": 81
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:wSZe7iPyAHIC",
@@ -30974,7 +31195,9 @@
         "2026-12-18": 100,
         "2026-12-19": 100,
         "2026-12-20": 100,
-        "2026-12-21": 100
+        "2026-12-21": 100,
+        "2026-12-22": 100,
+        "2026-12-23": 100
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:TIZ-Mc8IlK0C",
@@ -31999,7 +32222,9 @@
         "2026-12-18": 23,
         "2026-12-19": 23,
         "2026-12-20": 23,
-        "2026-12-21": 23
+        "2026-12-21": 23,
+        "2026-12-22": 23,
+        "2026-12-23": 23
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:yS__O9pkfxsC",
@@ -32256,7 +32481,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 26,
-        "2026-12-21": 26
+        "2026-12-21": 26,
+        "2026-12-22": 26,
+        "2026-12-23": 26
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:2SPgszV3JSQC",
@@ -32429,7 +32656,9 @@
         "2026-12-18": 81,
         "2026-12-19": 81,
         "2026-12-20": 82,
-        "2026-12-21": 82
+        "2026-12-21": 82,
+        "2026-12-22": 82,
+        "2026-12-23": 82
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:x3BrfUtjctIC",
@@ -33366,7 +33595,9 @@
         "2026-12-18": 33,
         "2026-12-19": 33,
         "2026-12-20": 33,
-        "2026-12-21": 33
+        "2026-12-21": 33,
+        "2026-12-22": 33,
+        "2026-12-23": 33
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:hMod-77fHWUC",
@@ -33623,7 +33854,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:e8QtjKZPWEsC",
@@ -33711,7 +33944,9 @@
         "2026-12-18": 43,
         "2026-12-19": 43,
         "2026-12-20": 43,
-        "2026-12-21": 43
+        "2026-12-21": 43,
+        "2026-12-22": 43,
+        "2026-12-23": 44
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:eq_4NgCLNE0C",
@@ -33970,7 +34205,9 @@
         "2026-12-18": 23,
         "2026-12-19": 23,
         "2026-12-20": 23,
-        "2026-12-21": 23
+        "2026-12-21": 23,
+        "2026-12-22": 23,
+        "2026-12-23": 23
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:D6P_Evy9vZgC",
@@ -34483,7 +34720,9 @@
         "2026-12-18": 397,
         "2026-12-19": 397,
         "2026-12-20": 397,
-        "2026-12-21": 397
+        "2026-12-21": 397,
+        "2026-12-22": 397,
+        "2026-12-23": 397
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:mel-f30kHHgC",
@@ -35073,7 +35312,9 @@
         "2026-12-18": 24,
         "2026-12-19": 24,
         "2026-12-20": 24,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:X8BjL4xH9TEC",
@@ -35160,7 +35401,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:02qyplpeh24C",
@@ -35671,7 +35914,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 26,
-        "2026-12-21": 26
+        "2026-12-21": 26,
+        "2026-12-22": 26,
+        "2026-12-23": 26
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:OeO3PiPA3c0C",
@@ -36318,7 +36563,9 @@
         "2026-12-18": 31,
         "2026-12-19": 31,
         "2026-12-20": 31,
-        "2026-12-21": 31
+        "2026-12-21": 31,
+        "2026-12-22": 31,
+        "2026-12-23": 31
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:OfS8n6y7Q1sC",
@@ -37200,7 +37447,9 @@
         "2026-12-18": 40,
         "2026-12-19": 40,
         "2026-12-20": 40,
-        "2026-12-21": 40
+        "2026-12-21": 40,
+        "2026-12-22": 40,
+        "2026-12-23": 40
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:ufRu-3EevmwC",
@@ -37288,7 +37537,9 @@
         "2026-12-18": 41,
         "2026-12-19": 41,
         "2026-12-20": 41,
-        "2026-12-21": 41
+        "2026-12-21": 41,
+        "2026-12-22": 41,
+        "2026-12-23": 41
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:f2IySw72cVMC",
@@ -37460,7 +37711,9 @@
         "2026-12-18": 100,
         "2026-12-19": 100,
         "2026-12-20": 100,
-        "2026-12-21": 100
+        "2026-12-21": 100,
+        "2026-12-22": 100,
+        "2026-12-23": 100
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:jUqCk8qRJtQC",
@@ -37796,7 +38049,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:0sHf1WQLiqoC",
@@ -39184,7 +39439,9 @@
         "2026-12-18": 42,
         "2026-12-19": 42,
         "2026-12-20": 42,
-        "2026-12-21": 42
+        "2026-12-21": 42,
+        "2026-12-22": 42,
+        "2026-12-23": 42
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:OCfQP8wG_bYC",
@@ -39271,7 +39528,9 @@
         "2026-12-18": 31,
         "2026-12-19": 31,
         "2026-12-20": 31,
-        "2026-12-21": 31
+        "2026-12-21": 31,
+        "2026-12-22": 31,
+        "2026-12-23": 31
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:RGFaLdJalmkC",
@@ -39359,7 +39618,9 @@
         "2026-12-18": 161,
         "2026-12-19": 161,
         "2026-12-20": 161,
-        "2026-12-21": 161
+        "2026-12-21": 161,
+        "2026-12-22": 161,
+        "2026-12-23": 161
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:UebtZRa9Y70C",
@@ -40715,7 +40976,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:qjOaPVxHD88C",
@@ -40802,7 +41065,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:ji29sEi2x40C",
@@ -41058,7 +41323,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Rfv4fJgFW-wC",
@@ -42163,7 +42430,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:MyEGAj8fA98C",
@@ -42250,7 +42519,9 @@
         "2026-12-18": 28,
         "2026-12-19": 28,
         "2026-12-20": 28,
-        "2026-12-21": 28
+        "2026-12-21": 28,
+        "2026-12-22": 28,
+        "2026-12-23": 28
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:qhIcoX8QylYC",
@@ -42658,7 +42929,9 @@
         "2026-12-18": 63,
         "2026-12-19": 63,
         "2026-12-20": 63,
-        "2026-12-21": 63
+        "2026-12-21": 63,
+        "2026-12-22": 63,
+        "2026-12-23": 63
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:KDkt2j_AiyIC",
@@ -42830,7 +43103,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:KsHrIg64uVUC",
@@ -43401,7 +43676,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:HswujJYOgdQC",
@@ -43488,7 +43765,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:xqVt0NE8Gh4C",
@@ -44085,7 +44364,9 @@
         "2026-12-18": 40,
         "2026-12-19": 40,
         "2026-12-20": 40,
-        "2026-12-21": 40
+        "2026-12-21": 40,
+        "2026-12-22": 40,
+        "2026-12-23": 40
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:7PzlFSSx8tAC",
@@ -44511,7 +44792,9 @@
         "2026-12-18": 32,
         "2026-12-19": 32,
         "2026-12-20": 32,
-        "2026-12-21": 32
+        "2026-12-21": 32,
+        "2026-12-22": 32,
+        "2026-12-23": 32
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:rt76XxiL7BoC",
@@ -44931,7 +45214,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:5oqvLvXezWAC",
@@ -45102,7 +45387,9 @@
         "2026-12-18": 32,
         "2026-12-19": 32,
         "2026-12-20": 32,
-        "2026-12-21": 32
+        "2026-12-21": 32,
+        "2026-12-22": 32,
+        "2026-12-23": 32
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:B7x27M1etvwC",
@@ -45190,7 +45477,9 @@
         "2026-12-18": 54,
         "2026-12-19": 54,
         "2026-12-20": 54,
-        "2026-12-21": 54
+        "2026-12-21": 54,
+        "2026-12-22": 54,
+        "2026-12-23": 54
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:gyFZhc6YOh8C",
@@ -45362,7 +45651,9 @@
         "2026-12-18": 24,
         "2026-12-19": 24,
         "2026-12-20": 24,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:D3btL2lJ8W4C",
@@ -45703,7 +45994,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:OlGoE9RybnsC",
@@ -46044,7 +46337,9 @@
         "2026-12-18": 31,
         "2026-12-19": 31,
         "2026-12-20": 31,
-        "2026-12-21": 31
+        "2026-12-21": 31,
+        "2026-12-22": 31,
+        "2026-12-23": 31
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:agCwGMk3-KkC",
@@ -46140,7 +46435,9 @@
         "2026-12-18": 40,
         "2026-12-19": 40,
         "2026-12-20": 40,
-        "2026-12-21": 40
+        "2026-12-21": 40,
+        "2026-12-22": 40,
+        "2026-12-23": 40
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:x1A6-ql9Lh8C",
@@ -46846,7 +47143,9 @@
         "2026-12-18": 35,
         "2026-12-19": 35,
         "2026-12-20": 35,
-        "2026-12-21": 35
+        "2026-12-21": 35,
+        "2026-12-22": 35,
+        "2026-12-23": 35
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:hV1lSNenGuMC",
@@ -47696,7 +47995,9 @@
         "2026-12-18": 46,
         "2026-12-19": 46,
         "2026-12-20": 46,
-        "2026-12-21": 46
+        "2026-12-21": 46,
+        "2026-12-22": 46,
+        "2026-12-23": 46
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:iH-uZ7U-co4C",
@@ -47867,7 +48168,9 @@
         "2026-12-18": 35,
         "2026-12-19": 35,
         "2026-12-20": 35,
-        "2026-12-21": 36
+        "2026-12-21": 36,
+        "2026-12-22": 36,
+        "2026-12-23": 36
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:gWVtBJCTiZYC",
@@ -48124,7 +48427,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:CrdmdnJxex8C",
@@ -48381,7 +48686,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:aMQnNzTHVu4C",
@@ -49061,7 +49368,9 @@
         "2026-12-18": 46,
         "2026-12-19": 46,
         "2026-12-20": 46,
-        "2026-12-21": 47
+        "2026-12-21": 47,
+        "2026-12-22": 47,
+        "2026-12-23": 47
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:HmV82NGa4boC",
@@ -49149,7 +49458,9 @@
         "2026-12-18": 91,
         "2026-12-19": 91,
         "2026-12-20": 91,
-        "2026-12-21": 91
+        "2026-12-21": 91,
+        "2026-12-22": 91,
+        "2026-12-23": 91
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:59zRXzCADgwC",
@@ -49405,7 +49716,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:86yHfZo4Dq0C",
@@ -49492,7 +49805,9 @@
         "2026-12-18": 31,
         "2026-12-19": 31,
         "2026-12-20": 31,
-        "2026-12-21": 31
+        "2026-12-21": 31,
+        "2026-12-22": 31,
+        "2026-12-23": 31
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:8l94GY-vsKsC",
@@ -49579,7 +49894,9 @@
         "2026-12-18": 32,
         "2026-12-19": 32,
         "2026-12-20": 32,
-        "2026-12-21": 32
+        "2026-12-21": 32,
+        "2026-12-22": 32,
+        "2026-12-23": 32
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:bR5oKgKGZ9kC",
@@ -49666,7 +49983,9 @@
         "2026-12-18": 35,
         "2026-12-19": 35,
         "2026-12-20": 35,
-        "2026-12-21": 35
+        "2026-12-21": 35,
+        "2026-12-22": 35,
+        "2026-12-23": 35
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:c6PcrBij-CUC",
@@ -50094,7 +50413,9 @@
         "2026-12-18": 87,
         "2026-12-19": 87,
         "2026-12-20": 88,
-        "2026-12-21": 88
+        "2026-12-21": 88,
+        "2026-12-22": 88,
+        "2026-12-23": 88
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:lEqHes_HPG0C",
@@ -50182,7 +50503,9 @@
         "2026-12-18": 45,
         "2026-12-19": 45,
         "2026-12-20": 45,
-        "2026-12-21": 45
+        "2026-12-21": 45,
+        "2026-12-22": 45,
+        "2026-12-23": 45
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:XHDxo0IFPB8C",
@@ -50270,7 +50593,9 @@
         "2026-12-18": 61,
         "2026-12-19": 61,
         "2026-12-20": 61,
-        "2026-12-21": 61
+        "2026-12-21": 61,
+        "2026-12-22": 61,
+        "2026-12-23": 61
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:0U2LDkvwOo4C",
@@ -50357,7 +50682,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:fGf7eakw1skC",
@@ -50444,7 +50771,9 @@
         "2026-12-18": 36,
         "2026-12-19": 36,
         "2026-12-20": 36,
-        "2026-12-21": 36
+        "2026-12-21": 36,
+        "2026-12-22": 36,
+        "2026-12-23": 36
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:XU5Z2mhinIMC",
@@ -50542,7 +50871,9 @@
         "2026-12-18": 62,
         "2026-12-19": 62,
         "2026-12-20": 62,
-        "2026-12-21": 62
+        "2026-12-21": 62,
+        "2026-12-22": 62,
+        "2026-12-23": 62
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:z9bEO1GD3pEC",
@@ -50629,7 +50960,9 @@
         "2026-12-18": 36,
         "2026-12-19": 36,
         "2026-12-20": 36,
-        "2026-12-21": 36
+        "2026-12-21": 36,
+        "2026-12-22": 36,
+        "2026-12-23": 36
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:yI8EsfspGhQC",
@@ -50801,7 +51134,9 @@
         "2026-12-18": 73,
         "2026-12-19": 73,
         "2026-12-20": 74,
-        "2026-12-21": 75
+        "2026-12-21": 75,
+        "2026-12-22": 75,
+        "2026-12-23": 75
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:thkM2fmW5swC",
@@ -50888,7 +51223,9 @@
         "2026-12-18": 39,
         "2026-12-19": 39,
         "2026-12-20": 39,
-        "2026-12-21": 39
+        "2026-12-21": 39,
+        "2026-12-22": 39,
+        "2026-12-23": 39
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:77V1EFeK8QkC",
@@ -51228,7 +51565,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 26,
-        "2026-12-21": 26
+        "2026-12-21": 26,
+        "2026-12-22": 26,
+        "2026-12-23": 26
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:joaEdbMnRSAC",
@@ -51573,7 +51912,9 @@
         "2026-12-18": 72,
         "2026-12-19": 72,
         "2026-12-20": 72,
-        "2026-12-21": 72
+        "2026-12-21": 72,
+        "2026-12-22": 72,
+        "2026-12-23": 72
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:ruyezt5ZtCIC",
@@ -51660,7 +52001,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:0TClPGxAmEMC",
@@ -51832,7 +52175,9 @@
         "2026-12-18": 50,
         "2026-12-19": 50,
         "2026-12-20": 50,
-        "2026-12-21": 50
+        "2026-12-21": 50,
+        "2026-12-22": 50,
+        "2026-12-23": 50
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:zA6iFVUQeVQC",
@@ -51919,7 +52264,9 @@
         "2026-12-18": 35,
         "2026-12-19": 35,
         "2026-12-20": 35,
-        "2026-12-21": 35
+        "2026-12-21": 35,
+        "2026-12-22": 35,
+        "2026-12-23": 35
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:9Nmd_mFXekcC",
@@ -52007,7 +52354,9 @@
         "2026-12-18": 43,
         "2026-12-19": 43,
         "2026-12-20": 43,
-        "2026-12-21": 43
+        "2026-12-21": 43,
+        "2026-12-22": 43,
+        "2026-12-23": 44
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Vz0tdIHChhsC",
@@ -52606,7 +52955,9 @@
         "2026-12-18": 456,
         "2026-12-19": 456,
         "2026-12-20": 456,
-        "2026-12-21": 457
+        "2026-12-21": 457,
+        "2026-12-22": 457,
+        "2026-12-23": 457
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:TA2J6If_vOcC",
@@ -53009,7 +53360,9 @@
         "2026-12-18": 116,
         "2026-12-19": 116,
         "2026-12-20": 116,
-        "2026-12-21": 116
+        "2026-12-21": 116,
+        "2026-12-22": 116,
+        "2026-12-23": 116
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:B-L1oJnry8cC",
@@ -53438,7 +53791,9 @@
         "2026-12-18": 45,
         "2026-12-19": 45,
         "2026-12-20": 45,
-        "2026-12-21": 45
+        "2026-12-21": 45,
+        "2026-12-22": 45,
+        "2026-12-23": 45
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:7q7mz_VC1OIC",
@@ -53611,7 +53966,9 @@
         "2026-12-18": 128,
         "2026-12-19": 128,
         "2026-12-20": 128,
-        "2026-12-21": 128
+        "2026-12-21": 128,
+        "2026-12-22": 128,
+        "2026-12-23": 128
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Z2pNflN8LBoC",
@@ -53699,7 +54056,9 @@
         "2026-12-18": 41,
         "2026-12-19": 41,
         "2026-12-20": 41,
-        "2026-12-21": 41
+        "2026-12-21": 41,
+        "2026-12-22": 41,
+        "2026-12-23": 41
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:mUTDmLJW7EoC",
@@ -53786,7 +54145,9 @@
         "2026-12-18": 23,
         "2026-12-19": 23,
         "2026-12-20": 23,
-        "2026-12-21": 23
+        "2026-12-21": 23,
+        "2026-12-22": 23,
+        "2026-12-23": 23
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:N63c6Z09yoIC",
@@ -53874,7 +54235,9 @@
         "2026-12-18": 262,
         "2026-12-19": 262,
         "2026-12-20": 263,
-        "2026-12-21": 263
+        "2026-12-21": 263,
+        "2026-12-22": 263,
+        "2026-12-23": 263
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:kcTtyY6ams4C",
@@ -54046,7 +54409,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:lWZ-Rgc0HLgC",
@@ -54303,7 +54668,9 @@
         "2026-12-18": 31,
         "2026-12-19": 31,
         "2026-12-20": 31,
-        "2026-12-21": 31
+        "2026-12-21": 31,
+        "2026-12-22": 31,
+        "2026-12-23": 31
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:S9V7H-Nz35UC",
@@ -54390,7 +54757,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:2UJXz1VFelEC",
@@ -54477,7 +54846,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:i2WBo1Z0jAEC",
@@ -54903,7 +55274,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 26,
-        "2026-12-21": 26
+        "2026-12-21": 26,
+        "2026-12-22": 26,
+        "2026-12-23": 26
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:85sL7E1SSRcC",
@@ -55333,7 +55706,9 @@
         "2026-12-18": 82,
         "2026-12-19": 82,
         "2026-12-20": 83,
-        "2026-12-21": 83
+        "2026-12-21": 83,
+        "2026-12-22": 83,
+        "2026-12-23": 84
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:wjBq0-pscrAC",
@@ -55589,7 +55964,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:w14XCadsDagC",
@@ -55848,7 +56225,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:KH-Iy8IzxhYC",
@@ -55936,7 +56315,9 @@
         "2026-12-18": 218,
         "2026-12-19": 218,
         "2026-12-20": 218,
-        "2026-12-21": 218
+        "2026-12-21": 218,
+        "2026-12-22": 218,
+        "2026-12-23": 220
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:b1ISl_ktn64C",
@@ -56023,7 +56404,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:wrCxuZLGs6cC",
@@ -56621,7 +57004,9 @@
         "2026-12-18": 31,
         "2026-12-19": 31,
         "2026-12-20": 31,
-        "2026-12-21": 31
+        "2026-12-21": 31,
+        "2026-12-22": 31,
+        "2026-12-23": 31
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:zMY8q35v6VMC",
@@ -56708,7 +57093,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 26,
-        "2026-12-21": 26
+        "2026-12-21": 26,
+        "2026-12-22": 26,
+        "2026-12-23": 26
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:aGf9zYFaS9MC",
@@ -56796,7 +57183,9 @@
         "2026-12-18": 93,
         "2026-12-19": 93,
         "2026-12-20": 93,
-        "2026-12-21": 93
+        "2026-12-21": 93,
+        "2026-12-22": 93,
+        "2026-12-23": 93
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:M3NEmzRMIkIC",
@@ -57137,7 +57526,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:tS2w5q8j5-wC",
@@ -57309,7 +57700,9 @@
         "2026-12-18": 32,
         "2026-12-19": 32,
         "2026-12-20": 32,
-        "2026-12-21": 32
+        "2026-12-21": 32,
+        "2026-12-22": 32,
+        "2026-12-23": 32
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:k3VGdJ7C2vgC",
@@ -57737,7 +58130,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:GO2DTSf4MZMC",
@@ -58942,7 +59337,9 @@
         "2026-12-18": 36,
         "2026-12-19": 36,
         "2026-12-20": 35,
-        "2026-12-21": 35
+        "2026-12-21": 35,
+        "2026-12-22": 35,
+        "2026-12-23": 35
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:V2QIFXLZdV4C",
@@ -59965,7 +60362,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:lZSosCVXZD8C",
@@ -60305,7 +60704,9 @@
         "2026-12-18": 99,
         "2026-12-19": 99,
         "2026-12-20": 99,
-        "2026-12-21": 99
+        "2026-12-21": 99,
+        "2026-12-22": 99,
+        "2026-12-23": 99
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:6iKmjGw6OAgC",
@@ -60810,7 +61211,9 @@
         "2026-12-18": 23,
         "2026-12-19": 23,
         "2026-12-20": 23,
-        "2026-12-21": 23
+        "2026-12-21": 23,
+        "2026-12-22": 23,
+        "2026-12-23": 23
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:q2DxgONcQ68C",
@@ -60898,7 +61301,9 @@
         "2026-12-18": 96,
         "2026-12-19": 96,
         "2026-12-20": 96,
-        "2026-12-21": 96
+        "2026-12-21": 96,
+        "2026-12-22": 96,
+        "2026-12-23": 96
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:wLxue7F8ec0C",
@@ -60985,7 +61390,9 @@
         "2026-12-18": 32,
         "2026-12-19": 32,
         "2026-12-20": 33,
-        "2026-12-21": 34
+        "2026-12-21": 34,
+        "2026-12-22": 34,
+        "2026-12-23": 34
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:viP-qiFw8s0C",
@@ -61073,7 +61480,9 @@
         "2026-12-18": 375,
         "2026-12-19": 375,
         "2026-12-20": 375,
-        "2026-12-21": 375
+        "2026-12-21": 375,
+        "2026-12-22": 375,
+        "2026-12-23": 375
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:qjMakFHDy7sC",
@@ -61160,7 +61569,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:0VSFeDpNB9YC",
@@ -61925,7 +62336,9 @@
         "2026-12-18": 31,
         "2026-12-19": 31,
         "2026-12-20": 31,
-        "2026-12-21": 31
+        "2026-12-21": 31,
+        "2026-12-22": 31,
+        "2026-12-23": 31
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:2253VHV31tMC",
@@ -62012,7 +62425,9 @@
         "2026-12-18": 28,
         "2026-12-19": 28,
         "2026-12-20": 28,
-        "2026-12-21": 28
+        "2026-12-21": 28,
+        "2026-12-22": 28,
+        "2026-12-23": 28
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:gjFswcl-TRQC",
@@ -62099,7 +62514,9 @@
         "2026-12-18": 34,
         "2026-12-19": 34,
         "2026-12-20": 34,
-        "2026-12-21": 34
+        "2026-12-21": 34,
+        "2026-12-22": 34,
+        "2026-12-23": 34
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:KV5dOBAvh8oC",
@@ -62186,7 +62603,9 @@
         "2026-12-18": 33,
         "2026-12-19": 33,
         "2026-12-20": 33,
-        "2026-12-21": 33
+        "2026-12-21": 33,
+        "2026-12-22": 33,
+        "2026-12-23": 33
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Fja2VXgnB68C",
@@ -62360,7 +62779,9 @@
         "2026-12-18": 33,
         "2026-12-19": 33,
         "2026-12-20": 33,
-        "2026-12-21": 33
+        "2026-12-21": 33,
+        "2026-12-22": 33,
+        "2026-12-23": 33
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:tLzud7Tc15MC",
@@ -62785,7 +63206,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:F0NXhNG7aVsC",
@@ -63292,7 +63715,9 @@
         "2026-12-18": 115,
         "2026-12-19": 115,
         "2026-12-20": 115,
-        "2026-12-21": 115
+        "2026-12-21": 115,
+        "2026-12-22": 115,
+        "2026-12-23": 115
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:4TOpqqG69KYC",
@@ -63636,7 +64061,9 @@
         "2026-12-18": 69,
         "2026-12-19": 69,
         "2026-12-20": 69,
-        "2026-12-21": 69
+        "2026-12-21": 69,
+        "2026-12-22": 69,
+        "2026-12-23": 69
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:eAlLMO4JVmQC",
@@ -63724,7 +64151,9 @@
         "2026-12-18": 48,
         "2026-12-19": 48,
         "2026-12-20": 48,
-        "2026-12-21": 48
+        "2026-12-21": 48,
+        "2026-12-22": 48,
+        "2026-12-23": 48
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:6VrQ_Oig6p4C",
@@ -63897,7 +64326,9 @@
         "2026-12-18": 120,
         "2026-12-19": 120,
         "2026-12-20": 120,
-        "2026-12-21": 120
+        "2026-12-21": 120,
+        "2026-12-22": 120,
+        "2026-12-23": 120
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:CPlVwKnI7G4C",
@@ -63985,7 +64416,9 @@
         "2026-12-18": 182,
         "2026-12-19": 182,
         "2026-12-20": 182,
-        "2026-12-21": 182
+        "2026-12-21": 182,
+        "2026-12-22": 182,
+        "2026-12-23": 182
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:WF5omc3nYNoC",
@@ -64073,7 +64506,9 @@
         "2026-12-18": 58,
         "2026-12-19": 58,
         "2026-12-20": 58,
-        "2026-12-21": 58
+        "2026-12-21": 58,
+        "2026-12-22": 58,
+        "2026-12-23": 58
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:JzmTb4SyfQcC",
@@ -64584,7 +65019,9 @@
         "2026-12-18": 102,
         "2026-12-19": 102,
         "2026-12-20": 102,
-        "2026-12-21": 102
+        "2026-12-21": 102,
+        "2026-12-22": 102,
+        "2026-12-23": 102
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:4DMP91E08xMC",
@@ -64841,7 +65278,9 @@
         "2026-12-18": 223,
         "2026-12-19": 223,
         "2026-12-20": 223,
-        "2026-12-21": 223
+        "2026-12-21": 223,
+        "2026-12-22": 223,
+        "2026-12-23": 223
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:topJdmUrRPYC",
@@ -64928,7 +65367,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:DwjEEbtpRbkC",
@@ -65101,7 +65542,9 @@
         "2026-12-18": 99,
         "2026-12-19": 99,
         "2026-12-20": 99,
-        "2026-12-21": 99
+        "2026-12-21": 99,
+        "2026-12-22": 99,
+        "2026-12-23": 99
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:hYn2feYqS88C",
@@ -65189,7 +65632,9 @@
         "2026-12-18": 63,
         "2026-12-19": 63,
         "2026-12-20": 63,
-        "2026-12-21": 63
+        "2026-12-21": 63,
+        "2026-12-22": 63,
+        "2026-12-23": 63
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:1pey-SaUeH0C",
@@ -65361,7 +65806,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 26,
-        "2026-12-21": 26
+        "2026-12-21": 26,
+        "2026-12-22": 26,
+        "2026-12-23": 26
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:HLsWlicpUl4C",
@@ -65617,7 +66064,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:5lpRS_NW7LAC",
@@ -65875,7 +66324,9 @@
         "2026-12-18": 109,
         "2026-12-19": 109,
         "2026-12-20": 109,
-        "2026-12-21": 109
+        "2026-12-21": 109,
+        "2026-12-22": 109,
+        "2026-12-23": 109
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:c4A-nLdbYHEC",
@@ -66048,7 +66499,9 @@
         "2026-12-18": 90,
         "2026-12-19": 90,
         "2026-12-20": 90,
-        "2026-12-21": 90
+        "2026-12-21": 90,
+        "2026-12-22": 90,
+        "2026-12-23": 90
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:BmWJbWwHJAwC",
@@ -66416,7 +66869,9 @@
         "2026-12-18": 344,
         "2026-12-19": 344,
         "2026-12-20": 346,
-        "2026-12-21": 345
+        "2026-12-21": 345,
+        "2026-12-22": 345,
+        "2026-12-23": 345
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Y2wsZ1s-vmcC",
@@ -66588,7 +67043,9 @@
         "2026-12-18": 34,
         "2026-12-19": 34,
         "2026-12-20": 34,
-        "2026-12-21": 34
+        "2026-12-21": 34,
+        "2026-12-22": 34,
+        "2026-12-23": 34
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:1jRQbpGgOMsC",
@@ -66931,7 +67388,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:r5OUXZcYtFsC",
@@ -67019,7 +67478,9 @@
         "2026-12-18": 144,
         "2026-12-19": 144,
         "2026-12-20": 144,
-        "2026-12-21": 144
+        "2026-12-21": 144,
+        "2026-12-22": 144,
+        "2026-12-23": 144
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:hnLuywnv79wC",
@@ -67107,7 +67568,9 @@
         "2026-12-18": 46,
         "2026-12-19": 46,
         "2026-12-20": 46,
-        "2026-12-21": 46
+        "2026-12-21": 46,
+        "2026-12-22": 46,
+        "2026-12-23": 46
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:iObmAvv4XHcC",
@@ -67280,7 +67743,9 @@
         "2026-12-18": 65,
         "2026-12-19": 65,
         "2026-12-20": 65,
-        "2026-12-21": 65
+        "2026-12-21": 65,
+        "2026-12-22": 65,
+        "2026-12-23": 65
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:RHpTSmoSYBkC",
@@ -67877,7 +68342,9 @@
         "2026-12-18": 170,
         "2026-12-19": 170,
         "2026-12-20": 170,
-        "2026-12-21": 170
+        "2026-12-21": 170,
+        "2026-12-22": 170,
+        "2026-12-23": 170
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:vj8KeYadoLsC",
@@ -68472,7 +68939,9 @@
         "2026-12-18": 31,
         "2026-12-19": 31,
         "2026-12-20": 31,
-        "2026-12-21": 31
+        "2026-12-21": 31,
+        "2026-12-22": 31,
+        "2026-12-23": 31
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:2GvbujVKL5cC",
@@ -68559,7 +69028,9 @@
         "2026-12-18": 33,
         "2026-12-19": 33,
         "2026-12-20": 33,
-        "2026-12-21": 33
+        "2026-12-21": 33,
+        "2026-12-22": 33,
+        "2026-12-23": 33
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:IQkZ9KeEy60C",
@@ -68816,7 +69287,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Ec25XKZgu8sC",
@@ -69328,7 +69801,9 @@
         "2026-12-18": 23,
         "2026-12-19": 23,
         "2026-12-20": 23,
-        "2026-12-21": 23
+        "2026-12-21": 23,
+        "2026-12-22": 23,
+        "2026-12-23": 23
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:-7hz9Je1r5AC",
@@ -69842,7 +70317,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:eD4gBvjuy14C",
@@ -71287,7 +71764,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Ev0xxeg9YZcC",
@@ -71628,7 +72107,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:0GUh10HiNGMC",
@@ -71716,7 +72197,9 @@
         "2026-12-18": 92,
         "2026-12-19": 92,
         "2026-12-20": 92,
-        "2026-12-21": 92
+        "2026-12-21": 92,
+        "2026-12-22": 92,
+        "2026-12-23": 93
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:HrvnDIceeq0C",
@@ -72058,7 +72541,9 @@
         "2026-12-18": 69,
         "2026-12-19": 69,
         "2026-12-20": 69,
-        "2026-12-21": 69
+        "2026-12-21": 69,
+        "2026-12-22": 69,
+        "2026-12-23": 69
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:nva1KoxQSsgC",
@@ -72145,7 +72630,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:NWfMFnOmw5AC",
@@ -72232,7 +72719,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:XgxCa-OkTKAC",
@@ -72488,7 +72977,9 @@
         "2026-12-18": 24,
         "2026-12-19": 24,
         "2026-12-20": 24,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:bUky9QZDauUC",
@@ -72576,7 +73067,9 @@
         "2026-12-18": 156,
         "2026-12-19": 156,
         "2026-12-20": 156,
-        "2026-12-21": 156
+        "2026-12-21": 156,
+        "2026-12-22": 156,
+        "2026-12-23": 156
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:ufrVoPGSRksC",
@@ -72837,7 +73330,9 @@
         "2026-12-18": 24,
         "2026-12-19": 24,
         "2026-12-20": 24,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:ubS2cUUI81cC",
@@ -73095,7 +73590,9 @@
         "2026-12-18": 195,
         "2026-12-19": 195,
         "2026-12-20": 195,
-        "2026-12-21": 195
+        "2026-12-21": 195,
+        "2026-12-22": 195,
+        "2026-12-23": 195
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:3s1wT3WcHBgC",
@@ -73268,7 +73765,9 @@
         "2026-12-18": 38,
         "2026-12-19": 38,
         "2026-12-20": 38,
-        "2026-12-21": 38
+        "2026-12-21": 38,
+        "2026-12-22": 38,
+        "2026-12-23": 38
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:TxN98J45HB8C",
@@ -73525,7 +74024,9 @@
         "2026-12-18": 53,
         "2026-12-19": 53,
         "2026-12-20": 53,
-        "2026-12-21": 53
+        "2026-12-21": 53,
+        "2026-12-22": 53,
+        "2026-12-23": 53
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:nb7KW1ujOQ8C",
@@ -74038,7 +74539,9 @@
         "2026-12-18": 46,
         "2026-12-19": 46,
         "2026-12-20": 46,
-        "2026-12-21": 46
+        "2026-12-21": 46,
+        "2026-12-22": 46,
+        "2026-12-23": 46
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:7JyflfnrP7gC",
@@ -74210,7 +74713,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:DFCteqpGOQ8C",
@@ -74383,7 +74888,9 @@
         "2026-12-18": 148,
         "2026-12-19": 148,
         "2026-12-20": 148,
-        "2026-12-21": 149
+        "2026-12-21": 149,
+        "2026-12-22": 149,
+        "2026-12-23": 149
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:_kc_bZDykSQC",
@@ -74555,7 +75062,9 @@
         "2026-12-18": 49,
         "2026-12-19": 49,
         "2026-12-20": 49,
-        "2026-12-21": 49
+        "2026-12-21": 49,
+        "2026-12-22": 49,
+        "2026-12-23": 49
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:LPZeul_q3PIC",
@@ -75744,7 +76253,9 @@
         "2026-12-18": 170,
         "2026-12-19": 170,
         "2026-12-20": 170,
-        "2026-12-21": 170
+        "2026-12-21": 170,
+        "2026-12-22": 170,
+        "2026-12-23": 170
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:EovWPm9-2CUC",
@@ -76087,7 +76598,9 @@
         "2026-12-18": 73,
         "2026-12-19": 73,
         "2026-12-20": 73,
-        "2026-12-21": 73
+        "2026-12-21": 73,
+        "2026-12-22": 73,
+        "2026-12-23": 73
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:cqSrFCEPAw0C",
@@ -76174,7 +76687,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:BrmTIyaxlBUC",
@@ -76262,7 +76777,9 @@
         "2026-12-18": 108,
         "2026-12-19": 108,
         "2026-12-20": 108,
-        "2026-12-21": 108
+        "2026-12-21": 108,
+        "2026-12-22": 108,
+        "2026-12-23": 108
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:5nxA0vEk-isC",
@@ -76520,7 +77037,9 @@
         "2026-12-18": 72,
         "2026-12-19": 72,
         "2026-12-20": 72,
-        "2026-12-21": 72
+        "2026-12-21": 72,
+        "2026-12-22": 72,
+        "2026-12-23": 72
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:ULOm3_A8WrAC",
@@ -76608,7 +77127,9 @@
         "2026-12-18": 47,
         "2026-12-19": 47,
         "2026-12-20": 47,
-        "2026-12-21": 47
+        "2026-12-21": 47,
+        "2026-12-22": 47,
+        "2026-12-23": 47
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:8dzOF9BpDQoC",
@@ -76781,7 +77302,9 @@
         "2026-12-18": 153,
         "2026-12-19": 153,
         "2026-12-20": 154,
-        "2026-12-21": 154
+        "2026-12-21": 154,
+        "2026-12-22": 154,
+        "2026-12-23": 154
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:9nIHM2J_mYcC",
@@ -76868,7 +77391,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:psR2z5j5274C",
@@ -77040,7 +77565,9 @@
         "2026-12-18": 28,
         "2026-12-19": 28,
         "2026-12-20": 28,
-        "2026-12-21": 28
+        "2026-12-21": 28,
+        "2026-12-22": 28,
+        "2026-12-23": 28
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:J_g5lzvAfSwC",
@@ -77213,7 +77740,9 @@
         "2026-12-18": 65,
         "2026-12-19": 65,
         "2026-12-20": 65,
-        "2026-12-21": 65
+        "2026-12-21": 65,
+        "2026-12-22": 65,
+        "2026-12-23": 65
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:hFOr9nPyWt4C",
@@ -77385,7 +77914,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:J-pR_7NvFogC",
@@ -77558,7 +78089,9 @@
         "2026-12-18": 107,
         "2026-12-19": 107,
         "2026-12-20": 107,
-        "2026-12-21": 107
+        "2026-12-21": 107,
+        "2026-12-22": 107,
+        "2026-12-23": 107
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:axOtAORPYx0C",
@@ -78236,7 +78769,9 @@
         "2026-12-18": 45,
         "2026-12-19": 45,
         "2026-12-20": 45,
-        "2026-12-21": 45
+        "2026-12-21": 45,
+        "2026-12-22": 45,
+        "2026-12-23": 45
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Mojj43d5GZwC",
@@ -78324,7 +78859,9 @@
         "2026-12-18": 613,
         "2026-12-19": 613,
         "2026-12-20": 613,
-        "2026-12-21": 613
+        "2026-12-21": 613,
+        "2026-12-22": 613,
+        "2026-12-23": 615
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:u-x6o8ySG0sC",
@@ -78412,7 +78949,9 @@
         "2026-12-18": 61,
         "2026-12-19": 61,
         "2026-12-20": 61,
-        "2026-12-21": 61
+        "2026-12-21": 61,
+        "2026-12-22": 61,
+        "2026-12-23": 62
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:YOwf2qJgpHMC",
@@ -79094,7 +79633,9 @@
         "2026-12-18": 73,
         "2026-12-19": 73,
         "2026-12-20": 73,
-        "2026-12-21": 73
+        "2026-12-21": 73,
+        "2026-12-22": 73,
+        "2026-12-23": 73
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:vYt2OgXto3YC",
@@ -79439,7 +79980,9 @@
         "2026-12-18": 71,
         "2026-12-19": 71,
         "2026-12-20": 71,
-        "2026-12-21": 71
+        "2026-12-21": 71,
+        "2026-12-22": 71,
+        "2026-12-23": 72
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:OnrRXi2Eg2UC",
@@ -79782,7 +80325,9 @@
         "2026-12-18": 545,
         "2026-12-19": 545,
         "2026-12-20": 545,
-        "2026-12-21": 545
+        "2026-12-21": 545,
+        "2026-12-22": 545,
+        "2026-12-23": 545
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:d1gkVwhDpl0C",
@@ -79954,7 +80499,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:mE3zHqWzvhQC",
@@ -80211,7 +80758,9 @@
         "2026-12-18": 39,
         "2026-12-19": 39,
         "2026-12-20": 39,
-        "2026-12-21": 39
+        "2026-12-21": 39,
+        "2026-12-22": 39,
+        "2026-12-23": 39
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:ZHo1McVdvXMC",
@@ -80639,7 +81188,9 @@
         "2026-12-18": 40,
         "2026-12-19": 40,
         "2026-12-20": 40,
-        "2026-12-21": 40
+        "2026-12-21": 40,
+        "2026-12-22": 40,
+        "2026-12-23": 40
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:maZDTaKrznsC",
@@ -80726,7 +81277,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:sMnzSg7TiA0C",
@@ -80978,7 +81531,9 @@
         "2026-12-18": 81,
         "2026-12-19": 81,
         "2026-12-20": 81,
-        "2026-12-21": 81
+        "2026-12-21": 81,
+        "2026-12-22": 81,
+        "2026-12-23": 81
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:r0Mn_QMdkyMC",
@@ -82346,7 +82901,9 @@
         "2026-12-18": 32,
         "2026-12-19": 32,
         "2026-12-20": 32,
-        "2026-12-21": 32
+        "2026-12-21": 32,
+        "2026-12-22": 32,
+        "2026-12-23": 32
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:pmkFy0c9SFEC",
@@ -82690,7 +83247,9 @@
         "2026-12-18": 34,
         "2026-12-19": 34,
         "2026-12-20": 34,
-        "2026-12-21": 34
+        "2026-12-21": 34,
+        "2026-12-22": 34,
+        "2026-12-23": 34
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:qE4H1tSSYIIC",
@@ -83032,7 +83591,9 @@
         "2026-12-18": 147,
         "2026-12-19": 147,
         "2026-12-20": 147,
-        "2026-12-21": 147
+        "2026-12-21": 147,
+        "2026-12-22": 147,
+        "2026-12-23": 147
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Zph67rFs4hoC",
@@ -83120,7 +83681,9 @@
         "2026-12-18": 120,
         "2026-12-19": 6,
         "2026-12-20": 6,
-        "2026-12-21": 6
+        "2026-12-21": 6,
+        "2026-12-22": 120,
+        "2026-12-23": 120
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:3fE2CSJIrl8C",
@@ -83292,7 +83855,9 @@
         "2026-12-18": 89,
         "2026-12-19": 89,
         "2026-12-20": 89,
-        "2026-12-21": 89
+        "2026-12-21": 89,
+        "2026-12-22": 89,
+        "2026-12-23": 89
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:ldfaerwXgEUC",
@@ -83380,7 +83945,9 @@
         "2026-12-18": 63,
         "2026-12-19": 63,
         "2026-12-20": 63,
-        "2026-12-21": 63
+        "2026-12-21": 63,
+        "2026-12-22": 63,
+        "2026-12-23": 63
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:aqlVkmm33-oC",
@@ -83553,7 +84120,9 @@
         "2026-12-18": 101,
         "2026-12-19": 101,
         "2026-12-20": 101,
-        "2026-12-21": 101
+        "2026-12-21": 101,
+        "2026-12-22": 101,
+        "2026-12-23": 101
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:0EnyYjriUFMC",
@@ -83641,7 +84210,9 @@
         "2026-12-18": 43,
         "2026-12-19": 43,
         "2026-12-20": 43,
-        "2026-12-21": 43
+        "2026-12-21": 43,
+        "2026-12-22": 43,
+        "2026-12-23": 43
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:mB3voiENLucC",
@@ -83900,7 +84471,9 @@
         "2026-12-18": 28,
         "2026-12-19": 28,
         "2026-12-20": 28,
-        "2026-12-21": 28
+        "2026-12-21": 28,
+        "2026-12-22": 28,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:qR0QNh1FeicC",
@@ -84073,7 +84646,9 @@
         "2026-12-18": 86,
         "2026-12-19": 86,
         "2026-12-20": 87,
-        "2026-12-21": 87
+        "2026-12-21": 87,
+        "2026-12-22": 87,
+        "2026-12-23": 87
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Wp0gIr-vW9MC",
@@ -84160,7 +84735,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:w48piNt9QLsC",
@@ -84749,7 +85326,9 @@
         "2026-12-18": 22,
         "2026-12-19": 22,
         "2026-12-20": 22,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:9uvUmQZnaecC",
@@ -85089,7 +85668,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:aVFGzZBxbVcC",
@@ -85176,7 +85757,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:QrG75NMnPlMC",
@@ -85436,7 +86019,9 @@
         "2026-12-18": 66,
         "2026-12-19": 66,
         "2026-12-20": 66,
-        "2026-12-21": 66
+        "2026-12-21": 66,
+        "2026-12-22": 66,
+        "2026-12-23": 66
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Rf6a1nC3vzYC",
@@ -85524,7 +86109,9 @@
         "2026-12-18": 59,
         "2026-12-19": 59,
         "2026-12-20": 59,
-        "2026-12-21": 59
+        "2026-12-21": 59,
+        "2026-12-22": 59,
+        "2026-12-23": 59
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:groDO8loCH4C",
@@ -85612,7 +86199,9 @@
         "2026-12-18": 136,
         "2026-12-19": 136,
         "2026-12-20": 136,
-        "2026-12-21": 136
+        "2026-12-21": 136,
+        "2026-12-22": 136,
+        "2026-12-23": 136
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:roLk4NBRz8UC",
@@ -85699,7 +86288,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:yOA6RG8w9-QC",
@@ -85786,7 +86377,9 @@
         "2026-12-18": 31,
         "2026-12-19": 31,
         "2026-12-20": 31,
-        "2026-12-21": 31
+        "2026-12-21": 31,
+        "2026-12-22": 31,
+        "2026-12-23": 31
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:lPNvfOEJVFUC",
@@ -85873,7 +86466,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 26,
-        "2026-12-21": 26
+        "2026-12-21": 26,
+        "2026-12-22": 26,
+        "2026-12-23": 26
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:YIG4090bppsC",
@@ -85988,7 +86583,9 @@
         "2026-12-18": 66,
         "2026-12-19": 66,
         "2026-12-20": 66,
-        "2026-12-21": 66
+        "2026-12-21": 66,
+        "2026-12-22": 66,
+        "2026-12-23": 66
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:HeT0ZceujKMC",
@@ -86500,7 +87097,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 26,
-        "2026-12-21": 26
+        "2026-12-21": 26,
+        "2026-12-22": 26,
+        "2026-12-23": 26
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:-z4IEurqN94C",
@@ -87692,7 +88291,9 @@
         "2026-12-18": 141,
         "2026-12-19": 141,
         "2026-12-20": 141,
-        "2026-12-21": 141
+        "2026-12-21": 141,
+        "2026-12-22": 141,
+        "2026-12-23": 141
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:NQc3cRXltbQC",
@@ -88037,7 +88638,9 @@
         "2026-12-18": 293,
         "2026-12-19": 293,
         "2026-12-20": 293,
-        "2026-12-21": 293
+        "2026-12-21": 293,
+        "2026-12-22": 293,
+        "2026-12-23": 293
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:hqOjcs7Dif8C",
@@ -89116,7 +89719,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:EGm_wfVom6QC",
@@ -89288,7 +89893,9 @@
         "2026-12-18": 24,
         "2026-12-19": 24,
         "2026-12-20": 24,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:YADIg1jqlLcC",
@@ -89545,7 +90152,9 @@
         "2026-12-18": 35,
         "2026-12-19": 35,
         "2026-12-20": 35,
-        "2026-12-21": 36
+        "2026-12-21": 36,
+        "2026-12-22": 36,
+        "2026-12-23": 36
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:EJ6cC2BCOHIC",
@@ -89658,7 +90267,9 @@
         "2026-12-18": 23,
         "2026-12-19": 23,
         "2026-12-20": 23,
-        "2026-12-21": 23
+        "2026-12-21": 23,
+        "2026-12-22": 23,
+        "2026-12-23": 23
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:dv5bmdg0oQMC",
@@ -90087,7 +90698,9 @@
         "2026-12-18": 108,
         "2026-12-19": 108,
         "2026-12-20": 108,
-        "2026-12-21": 108
+        "2026-12-21": 108,
+        "2026-12-22": 108,
+        "2026-12-23": 108
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:MXK_kJrjxJIC",
@@ -91028,7 +91641,9 @@
         "2026-12-18": 140,
         "2026-12-19": 140,
         "2026-12-20": 140,
-        "2026-12-21": 140
+        "2026-12-21": 140,
+        "2026-12-22": 140,
+        "2026-12-23": 140
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:pueQFr2p_mYC",
@@ -91538,7 +92153,9 @@
         "2026-12-18": 32,
         "2026-12-19": 32,
         "2026-12-20": 32,
-        "2026-12-21": 32
+        "2026-12-21": 32,
+        "2026-12-22": 32,
+        "2026-12-23": 32
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:1tcbc20uhugC",
@@ -91625,7 +92242,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:-YNTLn4IHxkC",
@@ -91882,7 +92501,9 @@
         "2026-12-18": 31,
         "2026-12-19": 31,
         "2026-12-20": 31,
-        "2026-12-21": 31
+        "2026-12-21": 31,
+        "2026-12-22": 31,
+        "2026-12-23": 31
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:zR-pXGLwxqsC",
@@ -92152,7 +92773,9 @@
         "2026-12-18": 66,
         "2026-12-19": 66,
         "2026-12-20": 66,
-        "2026-12-21": 66
+        "2026-12-21": 66,
+        "2026-12-22": 66,
+        "2026-12-23": 66
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:hmHAmvAdi5MC",
@@ -92409,7 +93032,9 @@
         "2026-12-18": 35,
         "2026-12-19": 35,
         "2026-12-20": 35,
-        "2026-12-21": 35
+        "2026-12-21": 35,
+        "2026-12-22": 35,
+        "2026-12-23": 35
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:O3NaXMp0MMsC",
@@ -94278,7 +94903,9 @@
         "2026-12-18": 36,
         "2026-12-19": 36,
         "2026-12-20": 36,
-        "2026-12-21": 36
+        "2026-12-21": 36,
+        "2026-12-22": 36,
+        "2026-12-23": 36
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:MxLO_N6qrasC",
@@ -94450,7 +95077,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:EILk6ercW-AC",
@@ -94709,7 +95338,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:RYcK_YlVTxYC",
@@ -94966,7 +95597,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:EUQCXRtRnyEC",
@@ -95137,7 +95770,9 @@
         "2026-12-18": 23,
         "2026-12-19": 23,
         "2026-12-20": 23,
-        "2026-12-21": 23
+        "2026-12-21": 23,
+        "2026-12-22": 23,
+        "2026-12-23": 23
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:P7LlSSNAG1YC",
@@ -95224,7 +95859,9 @@
         "2026-12-18": 28,
         "2026-12-19": 28,
         "2026-12-20": 28,
-        "2026-12-21": 28
+        "2026-12-21": 28,
+        "2026-12-22": 28,
+        "2026-12-23": 28
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:UFWoVIz_cAIC",
@@ -95396,7 +96033,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:tVl1pAhtFpIC",
@@ -96078,7 +96717,9 @@
         "2026-12-18": 111,
         "2026-12-19": 111,
         "2026-12-20": 111,
-        "2026-12-21": 111
+        "2026-12-21": 111,
+        "2026-12-22": 111,
+        "2026-12-23": 111
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:VxrznQoGMl0C",
@@ -96504,7 +97145,9 @@
         "2026-12-18": 70,
         "2026-12-19": 70,
         "2026-12-20": 70,
-        "2026-12-21": 70
+        "2026-12-21": 70,
+        "2026-12-22": 70,
+        "2026-12-23": 70
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:IBInekdKRWIC",
@@ -97097,7 +97740,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:__-MWuy60AoC",
@@ -97609,7 +98254,9 @@
         "2026-12-18": 202,
         "2026-12-19": 202,
         "2026-12-20": 202,
-        "2026-12-21": 202
+        "2026-12-21": 202,
+        "2026-12-22": 202,
+        "2026-12-23": 202
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:AYInfyleIOsC",
@@ -97781,7 +98428,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 26,
-        "2026-12-21": 26
+        "2026-12-21": 26,
+        "2026-12-22": 26,
+        "2026-12-23": 26
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:kW5yJ_waugkC",
@@ -97954,7 +98603,9 @@
         "2026-12-18": 93,
         "2026-12-19": 93,
         "2026-12-20": 93,
-        "2026-12-21": 93
+        "2026-12-21": 93,
+        "2026-12-22": 93,
+        "2026-12-23": 93
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:1KmG-tKEbvYC",
@@ -98042,7 +98693,9 @@
         "2026-12-18": 79,
         "2026-12-19": 79,
         "2026-12-20": 79,
-        "2026-12-21": 79
+        "2026-12-21": 79,
+        "2026-12-22": 79,
+        "2026-12-23": 80
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:WYjBsehLT-0C",
@@ -98814,7 +99467,9 @@
         "2026-12-18": 37,
         "2026-12-19": 37,
         "2026-12-20": 37,
-        "2026-12-21": 37
+        "2026-12-21": 37,
+        "2026-12-22": 37,
+        "2026-12-23": 37
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:JA_XoQZO0OoC",
@@ -99014,7 +99669,9 @@
         "2026-12-18": 60,
         "2026-12-19": 60,
         "2026-12-20": 60,
-        "2026-12-21": 60
+        "2026-12-21": 60,
+        "2026-12-22": 60,
+        "2026-12-23": 60
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:spHKbSKg0FsC",
@@ -99102,7 +99759,9 @@
         "2026-12-18": 157,
         "2026-12-19": 157,
         "2026-12-20": 157,
-        "2026-12-21": 157
+        "2026-12-21": 157,
+        "2026-12-22": 157,
+        "2026-12-23": 157
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:kNdYIx-mwKoC",
@@ -99189,7 +99848,9 @@
         "2026-12-18": 23,
         "2026-12-19": 23,
         "2026-12-20": 23,
-        "2026-12-21": 23
+        "2026-12-21": 23,
+        "2026-12-22": 23,
+        "2026-12-23": 23
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:GKpE47lcyEAC",
@@ -99702,7 +100363,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:JV2RwH3_ST0C",
@@ -99789,7 +100452,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:vBBvfLyuk5UC",
@@ -99961,7 +100626,9 @@
         "2026-12-18": 55,
         "2026-12-19": 55,
         "2026-12-20": 55,
-        "2026-12-21": 55
+        "2026-12-21": 55,
+        "2026-12-22": 55,
+        "2026-12-23": 55
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:YrPr6NLUjsMC",
@@ -100893,7 +101560,9 @@
         "2026-12-18": 26,
         "2026-12-19": 26,
         "2026-12-20": 26,
-        "2026-12-21": 26
+        "2026-12-21": 26,
+        "2026-12-22": 26,
+        "2026-12-23": 26
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:DSKnUxV7P6sC",
@@ -101150,7 +101819,9 @@
         "2026-12-18": 33,
         "2026-12-19": 33,
         "2026-12-20": 33,
-        "2026-12-21": 33
+        "2026-12-21": 33,
+        "2026-12-22": 33,
+        "2026-12-23": 33
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:dfXa6b-OQWMC",
@@ -101916,7 +102587,9 @@
         "2026-12-18": 34,
         "2026-12-19": 34,
         "2026-12-20": 34,
-        "2026-12-21": 34
+        "2026-12-21": 34,
+        "2026-12-22": 34,
+        "2026-12-23": 34
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:_TXyXcymQYIC",
@@ -103025,7 +103698,9 @@
         "2026-12-18": 41,
         "2026-12-19": 41,
         "2026-12-20": 41,
-        "2026-12-21": 41
+        "2026-12-21": 41,
+        "2026-12-22": 41,
+        "2026-12-23": 42
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:govzCpNz0AkC",
@@ -103973,7 +104648,9 @@
         "2026-12-18": 33,
         "2026-12-19": 33,
         "2026-12-20": 33,
-        "2026-12-21": 33
+        "2026-12-21": 33,
+        "2026-12-22": 33,
+        "2026-12-23": 33
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:brUMFgqIwuYC",
@@ -104060,7 +104737,9 @@
         "2026-12-18": 33,
         "2026-12-19": 33,
         "2026-12-20": 33,
-        "2026-12-21": 33
+        "2026-12-21": 33,
+        "2026-12-22": 33,
+        "2026-12-23": 33
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:zaWPYk0SwtcC",
@@ -104147,7 +104826,9 @@
         "2026-12-18": 24,
         "2026-12-19": 24,
         "2026-12-20": 24,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:YPHStTG90xoC",
@@ -105169,7 +105850,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:CbO25LH7EioC",
@@ -105847,7 +106530,9 @@
         "2026-12-18": 24,
         "2026-12-19": 24,
         "2026-12-20": 24,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:czbaHzMgHzMC",
@@ -106019,7 +106704,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:8m4wTQn51gQC",
@@ -106448,7 +107135,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:XeDezf1aGvMC",
@@ -106535,7 +107224,9 @@
         "2026-12-18": 32,
         "2026-12-19": 32,
         "2026-12-20": 32,
-        "2026-12-21": 32
+        "2026-12-21": 32,
+        "2026-12-22": 32,
+        "2026-12-23": 32
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:mdGv78FIKkEC",
@@ -106623,7 +107314,9 @@
         "2026-12-18": 39,
         "2026-12-19": 39,
         "2026-12-20": 39,
-        "2026-12-21": 39
+        "2026-12-21": 39,
+        "2026-12-22": 39,
+        "2026-12-23": 39
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:gvU8ZTPeqR8C",
@@ -106795,7 +107488,9 @@
         "2026-12-18": 33,
         "2026-12-19": 33,
         "2026-12-20": 33,
-        "2026-12-21": 33
+        "2026-12-21": 33,
+        "2026-12-22": 33,
+        "2026-12-23": 34
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:ojwIPZ3Q_M0C",
@@ -106882,7 +107577,9 @@
         "2026-12-18": 34,
         "2026-12-19": 34,
         "2026-12-20": 34,
-        "2026-12-21": 34
+        "2026-12-21": 34,
+        "2026-12-22": 34,
+        "2026-12-23": 34
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:TO92qYKFP5UC",
@@ -107055,7 +107752,9 @@
         "2026-12-18": 112,
         "2026-12-19": 112,
         "2026-12-20": 112,
-        "2026-12-21": 112
+        "2026-12-21": 112,
+        "2026-12-22": 112,
+        "2026-12-23": 112
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:G1UMdFYMoxkC",
@@ -107143,7 +107842,9 @@
         "2026-12-18": 76,
         "2026-12-19": 76,
         "2026-12-20": 76,
-        "2026-12-21": 76
+        "2026-12-21": 76,
+        "2026-12-22": 76,
+        "2026-12-23": 76
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:-uzm3Y7AvW0C",
@@ -107242,7 +107943,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:MaysuDekk9sC",
@@ -107498,7 +108201,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:aLuW2LJrqxQC",
@@ -107839,7 +108544,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:JgaSC4GK3rcC",
@@ -109284,7 +109991,9 @@
         "2026-12-18": 33,
         "2026-12-19": 33,
         "2026-12-20": 33,
-        "2026-12-21": 33
+        "2026-12-21": 33,
+        "2026-12-22": 33,
+        "2026-12-23": 33
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:pyW8ca7W8N0C",
@@ -109456,7 +110165,9 @@
         "2026-12-18": 33,
         "2026-12-19": 33,
         "2026-12-20": 33,
-        "2026-12-21": 33
+        "2026-12-21": 33,
+        "2026-12-22": 33,
+        "2026-12-23": 33
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:0dsCFdkECCQC",
@@ -109630,7 +110341,9 @@
         "2026-12-18": 23,
         "2026-12-19": 23,
         "2026-12-20": 23,
-        "2026-12-21": 23
+        "2026-12-21": 23,
+        "2026-12-22": 23,
+        "2026-12-23": 23
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:_axFR9aDTf0C",
@@ -109974,7 +110687,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Bl51RSoEHYIC",
@@ -110061,7 +110776,9 @@
         "2026-12-18": 27,
         "2026-12-19": 27,
         "2026-12-20": 27,
-        "2026-12-21": 27
+        "2026-12-21": 27,
+        "2026-12-22": 27,
+        "2026-12-23": 27
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:RpHT6yXJGWcC",
@@ -110234,7 +110951,9 @@
         "2026-12-18": 47,
         "2026-12-19": 47,
         "2026-12-20": 47,
-        "2026-12-21": 47
+        "2026-12-21": 47,
+        "2026-12-22": 47,
+        "2026-12-23": 47
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:70eg2SAEIzsC",
@@ -110577,7 +111296,9 @@
         "2026-12-18": 124,
         "2026-12-19": 124,
         "2026-12-20": 124,
-        "2026-12-21": 124
+        "2026-12-21": 124,
+        "2026-12-22": 124,
+        "2026-12-23": 124
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:AXPGKjj_ei8C",
@@ -111004,7 +111725,9 @@
         "2026-12-18": 403,
         "2026-12-19": 403,
         "2026-12-20": 405,
-        "2026-12-21": 406
+        "2026-12-21": 406,
+        "2026-12-22": 406,
+        "2026-12-23": 408
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:MOzItdknnOoC",
@@ -111178,7 +111901,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:KnBGLzNFU3EC",
@@ -111435,7 +112160,9 @@
         "2026-12-18": 24,
         "2026-12-19": 24,
         "2026-12-20": 24,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:ZXPVDZvx_usC",
@@ -111776,7 +112503,9 @@
         "2026-12-18": 28,
         "2026-12-19": 28,
         "2026-12-20": 28,
-        "2026-12-21": 28
+        "2026-12-21": 28,
+        "2026-12-22": 28,
+        "2026-12-23": 28
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:WliCQ7fkH-wC",
@@ -112544,7 +113273,9 @@
         "2026-12-18": 56,
         "2026-12-19": 56,
         "2026-12-20": 56,
-        "2026-12-21": 56
+        "2026-12-21": 56,
+        "2026-12-22": 56,
+        "2026-12-23": 56
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:0Pyx4n5biJAC",
@@ -113020,7 +113751,9 @@
         "2026-12-18": 28,
         "2026-12-19": 28,
         "2026-12-20": 28,
-        "2026-12-21": 28
+        "2026-12-21": 28,
+        "2026-12-22": 28,
+        "2026-12-23": 28
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:1werCE7_32MC",
@@ -113108,7 +113841,9 @@
         "2026-12-18": 48,
         "2026-12-19": 48,
         "2026-12-20": 48,
-        "2026-12-21": 48
+        "2026-12-21": 48,
+        "2026-12-22": 48,
+        "2026-12-23": 48
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:qArLyaEVSjgC",
@@ -113195,7 +113930,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:aWrUoCkCBaEC",
@@ -113623,7 +114360,9 @@
         "2026-12-18": 24,
         "2026-12-19": 24,
         "2026-12-20": 24,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:yD5IFk8b50cC",
@@ -113796,7 +114535,9 @@
         "2026-12-18": 43,
         "2026-12-19": 43,
         "2026-12-20": 43,
-        "2026-12-21": 43
+        "2026-12-21": 43,
+        "2026-12-22": 43,
+        "2026-12-23": 43
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:isC4tDSrTZIC",
@@ -113969,7 +114710,9 @@
         "2026-12-18": 79,
         "2026-12-19": 79,
         "2026-12-20": 79,
-        "2026-12-21": 79
+        "2026-12-21": 79,
+        "2026-12-22": 79,
+        "2026-12-23": 79
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:2vOInSJYjVwC",
@@ -114057,7 +114800,9 @@
         "2026-12-18": 85,
         "2026-12-19": 85,
         "2026-12-20": 85,
-        "2026-12-21": 85
+        "2026-12-21": 85,
+        "2026-12-22": 85,
+        "2026-12-23": 85
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:edDO8Oi4QzsC",
@@ -114482,7 +115227,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:wxNSnYwVx0AC",
@@ -114570,7 +115317,9 @@
         "2026-12-18": 123,
         "2026-12-19": 123,
         "2026-12-20": 124,
-        "2026-12-21": 124
+        "2026-12-21": 124,
+        "2026-12-22": 124,
+        "2026-12-23": 124
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:9v7jY6XdEjAC",
@@ -115081,7 +115830,9 @@
         "2026-12-18": 29,
         "2026-12-19": 29,
         "2026-12-20": 29,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 29,
+        "2026-12-23": 29
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:vE6qvmFncdQC",
@@ -115755,7 +116506,9 @@
         "2026-12-18": 24,
         "2026-12-19": 24,
         "2026-12-20": 24,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:xfYZDX8sPEcC",
@@ -116266,7 +117019,9 @@
         "2026-12-18": 67,
         "2026-12-19": 67,
         "2026-12-20": 67,
-        "2026-12-21": 67
+        "2026-12-21": 67,
+        "2026-12-22": 67,
+        "2026-12-23": 67
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:-f6ydRqryjwC",
@@ -116524,7 +117279,9 @@
         "2026-12-18": 59,
         "2026-12-19": 59,
         "2026-12-20": 59,
-        "2026-12-21": 59
+        "2026-12-21": 59,
+        "2026-12-22": 59,
+        "2026-12-23": 59
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:phXiTgWsA3IC",
@@ -116611,7 +117368,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:rIc-fhBTMqIC",
@@ -116698,7 +117457,9 @@
         "2026-12-18": 35,
         "2026-12-19": 35,
         "2026-12-20": 35,
-        "2026-12-21": 35
+        "2026-12-21": 35,
+        "2026-12-22": 35,
+        "2026-12-23": 35
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:wXeZnHswOLwC",
@@ -116786,7 +117547,9 @@
         "2026-12-18": 63,
         "2026-12-19": 63,
         "2026-12-20": 63,
-        "2026-12-21": 63
+        "2026-12-21": 63,
+        "2026-12-22": 63,
+        "2026-12-23": 63
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:fJu9UbcMGjkC",
@@ -116874,7 +117637,9 @@
         "2026-12-18": 422,
         "2026-12-19": 422,
         "2026-12-20": 423,
-        "2026-12-21": 423
+        "2026-12-21": 423,
+        "2026-12-22": 423,
+        "2026-12-23": 423
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:W7OEmFMy1HYC",
@@ -116962,7 +117727,9 @@
         "2026-12-18": 61,
         "2026-12-19": 61,
         "2026-12-20": 61,
-        "2026-12-21": 61
+        "2026-12-21": 61,
+        "2026-12-22": 61,
+        "2026-12-23": 61
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:RtRctb2lSbAC",
@@ -117049,7 +117816,9 @@
         "2026-12-18": 28,
         "2026-12-19": 28,
         "2026-12-20": 28,
-        "2026-12-21": 28
+        "2026-12-21": 28,
+        "2026-12-22": 28,
+        "2026-12-23": 28
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:B06RkWtwG_wC",
@@ -117548,7 +118317,9 @@
         "2026-12-18": 24,
         "2026-12-19": 24,
         "2026-12-20": 24,
-        "2026-12-21": 24
+        "2026-12-21": 24,
+        "2026-12-22": 24,
+        "2026-12-23": 24
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:5ct2hXp9qB4C",
@@ -117720,7 +118491,9 @@
         "2026-12-18": 32,
         "2026-12-19": 32,
         "2026-12-20": 32,
-        "2026-12-21": 32
+        "2026-12-21": 32,
+        "2026-12-22": 32,
+        "2026-12-23": 32
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:wsgvyqnMGiIC",
@@ -118063,7 +118836,9 @@
         "2026-12-18": 71,
         "2026-12-19": 71,
         "2026-12-20": 71,
-        "2026-12-21": 71
+        "2026-12-21": 71,
+        "2026-12-22": 71,
+        "2026-12-23": 71
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:qUcmZB5y_30C",
@@ -118150,7 +118925,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:j2GxDk2JBlYC",
@@ -119000,7 +119777,9 @@
         "2026-12-18": 184,
         "2026-12-19": 184,
         "2026-12-20": 184,
-        "2026-12-21": 184
+        "2026-12-21": 184,
+        "2026-12-22": 184,
+        "2026-12-23": 184
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:eQOLeE2rZwMC",
@@ -119345,7 +120124,9 @@
         "2026-12-18": 72,
         "2026-12-19": 72,
         "2026-12-20": 72,
-        "2026-12-21": 72
+        "2026-12-21": 72,
+        "2026-12-22": 72,
+        "2026-12-23": 72
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:2lNr6VoPGyEC",
@@ -119432,7 +120213,9 @@
         "2026-12-18": 33,
         "2026-12-19": 33,
         "2026-12-20": 33,
-        "2026-12-21": 33
+        "2026-12-21": 33,
+        "2026-12-22": 33,
+        "2026-12-23": 33
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:zebm8Pw5eyMC",
@@ -119520,7 +120303,9 @@
         "2026-12-18": 67,
         "2026-12-19": 67,
         "2026-12-20": 67,
-        "2026-12-21": 67
+        "2026-12-21": 67,
+        "2026-12-22": 67,
+        "2026-12-23": 67
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:IZKZNMMMWs0C",
@@ -119623,7 +120408,9 @@
         "2026-12-18": 77,
         "2026-12-19": 77,
         "2026-12-20": 76,
-        "2026-12-21": 76
+        "2026-12-21": 76,
+        "2026-12-22": 76,
+        "2026-12-23": 77
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:hlsRzHfzOwoC",
@@ -119796,7 +120583,9 @@
         "2026-12-18": 69,
         "2026-12-19": 69,
         "2026-12-20": 69,
-        "2026-12-21": 69
+        "2026-12-21": 69,
+        "2026-12-22": 69,
+        "2026-12-23": 69
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:ruOhjSzQj3IC",
@@ -120052,7 +120841,9 @@
         "2026-12-18": 32,
         "2026-12-19": 32,
         "2026-12-20": 32,
-        "2026-12-21": 32
+        "2026-12-21": 32,
+        "2026-12-22": 32,
+        "2026-12-23": 32
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:kWRwubw1DjEC",
@@ -120820,7 +121611,9 @@
         "2026-12-18": 177,
         "2026-12-19": 177,
         "2026-12-20": 177,
-        "2026-12-21": 177
+        "2026-12-21": 177,
+        "2026-12-22": 177,
+        "2026-12-23": 177
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:zBs93F57jOAC",
@@ -120991,7 +121784,9 @@
         "2026-12-18": 23,
         "2026-12-19": 23,
         "2026-12-20": 23,
-        "2026-12-21": 23
+        "2026-12-21": 23,
+        "2026-12-22": 23,
+        "2026-12-23": 23
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:g0Hda-A7MjsC",
@@ -121416,7 +122211,9 @@
         "2026-12-18": 47,
         "2026-12-19": 47,
         "2026-12-20": 47,
-        "2026-12-21": 48
+        "2026-12-21": 48,
+        "2026-12-22": 48,
+        "2026-12-23": 48
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:nwfoItMF7hMC",
@@ -122439,7 +123236,8 @@
         "2026-12-18": 23,
         "2026-12-19": 23,
         "2026-12-20": 23,
-        "2026-12-21": 23
+        "2026-12-21": 23,
+        "2026-12-22": 23
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:ae0xyBWlIcIC",
@@ -123546,7 +124344,9 @@
         "2026-12-18": 25,
         "2026-12-19": 25,
         "2026-12-20": 25,
-        "2026-12-21": 25
+        "2026-12-21": 25,
+        "2026-12-22": 25,
+        "2026-12-23": 25
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:Qqt8gOYqc0UC",
@@ -124056,7 +124856,9 @@
         "2026-12-18": 30,
         "2026-12-19": 30,
         "2026-12-20": 30,
-        "2026-12-21": 30
+        "2026-12-21": 30,
+        "2026-12-22": 30,
+        "2026-12-23": 30
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:CrVLTnlDqZQC",
@@ -124906,7 +125708,9 @@
         "2026-12-18": 32,
         "2026-12-19": 32,
         "2026-12-20": 32,
-        "2026-12-21": 32
+        "2026-12-21": 32,
+        "2026-12-22": 32,
+        "2026-12-23": 32
       },
       "meta": {},
       "pub_id": "SLgWQLEAAAAJ:lAfYOIClFDQC",
@@ -127351,6 +128155,16 @@
         "citations": 38155,
         "hindex": 87,
         "i10": 760
+      },
+      "2026-12-22": {
+        "citations": 38155,
+        "hindex": 87,
+        "i10": 760
+      },
+      "2026-12-23": {
+        "citations": 38187,
+        "hindex": 87,
+        "i10": 761
       }
     },
     "name": "Bo Li",
@@ -127358,5 +128172,5 @@
   },
   "schema": 2,
   "source": "dom",
-  "updated": "2026-12-21"
+  "updated": "2026-12-23"
 }
